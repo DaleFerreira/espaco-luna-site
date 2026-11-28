@@ -244,6 +244,64 @@ button,a{touch-action:manipulation}
 /* Ajuste do lead (28/11/2026): no computador o cartão das duas profissionais tinha muito vazio; ilustração e texto maiores */
 @media(min-width:1024px){.d4-duas .d4-meeting{width:clamp(240px,24vw,440px);height:clamp(130px,13vw,240px);margin-bottom:clamp(28px,3vw,48px)}.d4-duas p{font-size:clamp(17px,1.25vw,21px);max-width:34ch}}
 /* Ajuste do lead (28/11/2026): cartão da secagem centralizado na vertical quando a linha fica mais alta (tablet) */.d4-secagem{justify-content:center}
+
+/* Dobra 5: Preços Comparativo Interativo © 2026 Upward Creative Academy.
+   Moldura e mola reutilizadas em duas colunas de cartões-presente. */
+.d5-section{position:relative;isolation:isolate;overflow:hidden;background:var(--bg);padding:clamp(48px,6vw,104px) 0;scroll-margin-top:clamp(100px,10vw,140px)}
+.d5-wrap{width:min(1440px,92vw);margin-inline:auto;position:relative}
+.d5-defs{position:absolute;width:0;height:0;overflow:hidden}
+.d5-moon{position:absolute;right:clamp(-130px,-5vw,-30px);bottom:0;width:clamp(220px,30vw,550px);height:auto;color:var(--blush);opacity:.18;z-index:-1;pointer-events:none}
+.d5-head{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,72px);margin-bottom:clamp(28px,3.8vw,60px)}
+.d5-title{font:400 clamp(30px,3.5vw,58px)/1.12 Fraunces,serif;letter-spacing:-.035em;max-width:20ch;margin:0 0 clamp(16px,2vw,28px);text-wrap:balance}
+.d5-lead{font-size:clamp(15px,1.15vw,19px);line-height:1.7;max-width:61ch;margin:0}
+.d5-envelope{position:relative;width:clamp(230px,29vw,410px);height:clamp(180px,22vw,300px);justify-self:center;isolation:isolate}
+.d5-envelope-back{position:absolute;inset:30% 5% 3%;border:1px solid var(--line);background:var(--blush-50);border-radius:8px}
+.d5-envelope-back:before{content:'';position:absolute;width:69%;height:90%;left:15%;top:-39%;background:var(--blush-50);border:1px solid var(--line);transform:rotate(45deg);border-radius:12px;z-index:-1}
+.d5-letter{position:absolute;left:17%;top:5%;width:66%;height:78%;background:var(--white);border:1px solid var(--line);border-radius:8px;transform:rotate(-6deg);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:clamp(12px,1.8vw,28px);gap:clamp(4px,.6vw,10px);transition:transform .8s var(--ease);box-shadow:0 8px 30px #b4625a08}
+.d5-letter img{width:clamp(40px,4vw,56px);height:auto}.d5-letter span{font:400 clamp(27px,3vw,42px)/1.1 'Pinyon Script',cursive;color:var(--rose)}
+.d5-envelope-front{position:absolute;inset:32% 5% 3%;width:90%;height:65%;filter:drop-shadow(0 10px 12px #b4625a08)}
+.d5-envelope-ribbon{position:absolute;top:43%;bottom:3%;left:46%;width:8%;background:var(--blush);opacity:.85}
+.d5-bow{fill:none;stroke:var(--salmon);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;width:clamp(46px,5vw,66px);height:clamp(40px,4.5vw,60px)}
+.d5-envelope>.d5-bow{position:absolute;left:42%;top:43%;transform:rotate(-8deg)}
+@media(hover:hover){.d5-envelope:hover .d5-letter{transform:translateY(-12px) rotate(-4deg)}}
+.d5-box{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.5vw,38px);isolation:isolate}
+.d5-card{position:relative;min-width:0;background:var(--white);border:1px solid var(--line);border-radius:clamp(14px,1.5vw,22px);padding:clamp(22px,3vw,44px);display:flex;flex-direction:column;overflow:hidden}
+.d5-frame{position:absolute;top:0;left:0;z-index:2;display:block;pointer-events:none;border:3px solid var(--blush);border-radius:clamp(14px,1.5vw,22px);will-change:transform,width,height}
+.d5-card-ribbon{position:absolute;right:clamp(16px,2vw,28px);top:0;width:clamp(24px,3vw,38px);height:clamp(74px,8vw,100px);background:var(--blush);clip-path:polygon(0 0,100% 0,100% 100%,50% 87%,0 100%)}
+.d5-card>.d5-bow{position:absolute;right:clamp(5px,1vw,14px);top:clamp(10px,1.5vw,18px);transform:rotate(8deg)}
+.d5-seal{width:clamp(40px,4vw,56px);height:auto;margin-bottom:clamp(18px,2vw,26px)}
+.d5-card h3{font:400 clamp(26px,2.3vw,38px)/1.18 Fraunces,serif;letter-spacing:-.025em;color:var(--ink);margin:0;padding-right:clamp(10px,1.5vw,24px);max-width:23ch}
+.d5-subtitle{font-size:clamp(14px,1.1vw,17px);color:var(--rose);margin:clamp(5px,.7vw,10px) 0 0}
+.d5-description{font-size:clamp(15px,1.1vw,18px);line-height:1.7;margin:clamp(18px,1.8vw,26px) 0}
+.d5-items{list-style:none;padding:0;margin:0 0 clamp(24px,2.7vw,38px);display:grid;gap:clamp(14px,1.5vw,22px);font-size:clamp(15px,1.05vw,17px);line-height:1.6}
+.d5-items li{display:flex;align-items:flex-start;gap:clamp(10px,1vw,16px)}
+.d5-icon{width:clamp(21px,1.8vw,26px);height:clamp(21px,1.8vw,26px);stroke:var(--rose);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;margin-top:2px}
+.d5-items strong{font-weight:650}
+.d5-stub{position:relative;margin-top:auto;border-top:1px dashed var(--line);padding-top:clamp(20px,2.2vw,32px)}
+.d5-stub:before,.d5-stub:after{content:'';position:absolute;top:-7px;width:14px;height:14px;background:var(--bg);border:1px solid var(--line);border-radius:50%}
+.d5-stub:before{left:calc(-1 * clamp(22px,3vw,44px) - 8px)}.d5-stub:after{right:calc(-1 * clamp(22px,3vw,44px) - 8px)}
+.d5-tag{display:table;background:var(--sky);border-radius:4px;color:var(--ink);font-size:clamp(14px,1vw,16px);padding:clamp(3px,.4vw,6px) clamp(8px,1vw,14px);margin:0 0 clamp(14px,1.5vw,20px)}
+.d5-cta.luna-btn-ink{font:500 clamp(15px,1.15vw,17px)/1.4 Manrope,sans-serif;text-transform:none;letter-spacing:0;min-height:52px;max-width:100%;padding:clamp(13px,1.3vw,18px) clamp(12px,1.7vw,26px);gap:clamp(7px,.8vw,12px);align-self:flex-start}
+.d5-cta .luna-btn-ink__label{white-space:nowrap;margin:0}.d5-cta svg{width:20px;height:20px}
+.d5-how{margin-top:clamp(40px,5vw,78px)}
+.d5-how h3{font:400 clamp(25px,2.5vw,36px)/1.25 Fraunces,serif;color:var(--ink);margin:0 0 clamp(24px,3vw,42px);text-wrap:balance}
+.d5-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2vw,32px);counter-reset:d5-step}
+.d5-step{position:relative;counter-increment:d5-step;min-width:0;font-size:clamp(15px,1.05vw,17px);line-height:1.7}
+.d5-step:before{content:'';position:absolute;top:25px;left:0;right:calc(-1 * clamp(18px,2vw,32px));height:1px;background:var(--line);z-index:-1}.d5-step:last-child:before{right:0}
+.d5-step-mark{display:flex;align-items:center;gap:clamp(10px,1vw,16px);margin-bottom:clamp(14px,1.6vw,22px)}
+.d5-step-mark:before{content:counter(d5-step);display:grid;place-items:center;width:clamp(46px,4vw,54px);height:clamp(46px,4vw,54px);border-radius:50%;background:var(--blush-50);border:1px solid var(--line);font:400 clamp(22px,2vw,28px)/1 Fraunces,serif;color:var(--rose);flex-shrink:0}
+.d5-step-mark:after{content:'';width:5px;height:5px;border-radius:50%;background:var(--salmon);margin-left:auto}
+.d5-step-mark .d5-icon{background:var(--bg);box-shadow:0 0 0 8px var(--bg)}.d5-step p{margin:0}
+.d5-close{display:flex;align-items:flex-start;gap:clamp(8px,1vw,14px);font-size:clamp(14px,1vw,16px);margin:clamp(24px,3vw,40px) 0 0;color:var(--text)}
+@media(min-width:768px) and (max-width:1023px){.d5-head{grid-template-columns:1.6fr 1fr}.d5-envelope{width:clamp(230px,28vw,290px);height:clamp(180px,22vw,230px)}.d5-card{padding:clamp(20px,2.6vw,28px)}.d5-cta.luna-btn-ink{width:100%;font-size:15px;padding-inline:10px}.d5-steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.d5-step:nth-child(2):before{right:0}}
+@media(max-width:767px){.d5-head{grid-template-columns:1fr;gap:clamp(20px,5vw,32px)}.d5-title{max-width:22ch}.d5-envelope{height:clamp(140px,42vw,220px);width:clamp(210px,64vw,320px)}.d5-letter{padding-top:10px;gap:3px}.d5-letter img{width:40px}.d5-letter span{font-size:28px}.d5-box{grid-template-columns:1fr}.d5-card{padding:clamp(22px,5vw,34px)}.d5-cta.luna-btn-ink{font-size:15px}.d5-steps{grid-template-columns:1fr;gap:clamp(20px,5vw,28px)}.d5-step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px}.d5-step:before{top:24px;bottom:-28px;left:23px;width:1px;height:auto;right:auto}.d5-step:last-child:before{display:none}.d5-step-mark{display:flex;flex-direction:column;gap:10px;margin:0}.d5-step-mark:after{display:none}.d5-step-mark .d5-icon{width:22px;height:22px;box-shadow:0 0 0 4px var(--bg)}.d5-step p{padding-top:8px}}
+@media(max-width:374px){.d5-cta.luna-btn-ink{width:100%;padding-inline:12px}.d5-cta .luna-btn-ink__label{white-space:normal}}
+@media(max-height:500px) and (min-width:600px){.d5-head{grid-template-columns:1.7fr 1fr;gap:24px}.d5-envelope{width:230px;height:160px}.d5-box{grid-template-columns:repeat(2,minmax(0,1fr))}.d5-card{padding:22px}.d5-cta.luna-btn-ink{font-size:15px;padding-inline:10px}.d5-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.d5-step{display:block}.d5-step-mark{flex-direction:row}.d5-step:before{top:25px;left:0;right:0;bottom:auto;width:auto;height:1px}}
+@media(prefers-reduced-motion:reduce){.d5-envelope:hover .d5-letter{transform:rotate(-6deg)}.d5-frame{will-change:auto}}
+.motion-off .d5-envelope:hover .d5-letter{transform:rotate(-6deg)}
+/* Ajuste do lead (28/11/2026): o laço do envelope cobria "Vale Luna"; desce para a fita do bolso. A etiqueta azul repetia o nome do cartão; sai */
+.d5-envelope .d5-bow{top:66%!important;left:50%!important;right:auto!important;transform:translateX(-50%) rotate(-6deg)!important;z-index:3}
+.d5-tag{display:none!important}
 </style><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a class="brand" href="#inicio" aria-label="Espaço Luna, Spa e Bem-Estar"><img class="brand-logo" src="assets/img/logo-espaco-luna-horizontal.svg" width="136" height="46" alt="Espaço Luna, Spa e Bem-Estar"></a>
 <!-- Menu preparado para as próximas dobras:
 <nav class="navigation" id="navegacao" aria-label="Menu principal"><a href="#primeira-vez">Primeira vez</a><a href="#cuidados">Cuidados</a><a href="#experiencia">Experiência</a><a href="#presentear">Presentear</a><a href="#avaliacoes">Avaliações</a><a href="#como-chegar">Como chegar</a></nav><button type="button" class="menu-toggle" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false"><span></span><span></span></button>
@@ -476,6 +534,60 @@ button,a{touch-action:manipulation}
  </div>
 </section>
 <!-- DOBRA 5: #presentear | Vale Luna e Pausa Luna -->
+<section id="presentear" class="d5-section" aria-labelledby="d5-title">
+ <svg class="d5-moon" viewBox="0 0 300 360" fill="currentColor" aria-hidden="true"><path d="M250 12C38 0-38 259 156 342c-118-99-72-264 94-330Z"/></svg>
+ <div class="d5-wrap">
+  <div class="d5-head">
+   <div><h2 id="d5-title" class="d5-title">Presente bom é aquele que a pessoa sente.</h2><p class="d5-lead">Tem cliente que conheceu o Luna ganhando de presente: dos filhos no Dia das Mães, das filhas no aniversário. Agora é a sua vez de presentear alguém com um momento só dela.</p></div>
+   <div class="d5-envelope" aria-hidden="true"><div class="d5-envelope-back"></div><div class="d5-letter"><img src="assets/img/logo-espaco-luna-simbolo.svg" width="56" height="56" alt=""><span>Vale Luna</span></div><svg class="d5-envelope-front" viewBox="0 0 360 210" preserveAspectRatio="none"><path d="M1 1 180 117 359 1v195q0 13-13 13H14q-13 0-13-13Z" fill="#fdf1ee" stroke="#efdcd7"/><path d="m1 209 133-124m225 124L226 85" fill="none" stroke="#efdcd7"/></svg><div class="d5-envelope-ribbon"></div><svg class="d5-bow" viewBox="0 0 64 54"><use href="#d5-bow-path"/></svg></div>
+  </div>
+  <svg class="d5-defs" aria-hidden="true"><defs>
+   <path id="d5-bow-path" d="M32 25C6 25 7 1 20 9c8 5 12 16 12 16Zm0 0C58 25 57 1 44 9c-8 5-12 16-12 16ZM32 25c-3 9-8 16-17 21m17-21c4 8 9 13 17 17M28 26q4-5 8 0"/>
+   <g id="d5-calendar"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-14 4h3m4 0h3"/></g>
+   <g id="d5-mail"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 7 9-7"/></g>
+   <path id="d5-luna" d="M20 15.2A8.8 8.8 0 0 1 8.8 4 8.8 8.8 0 1 0 20 15.2Z"/>
+   <g id="d5-list"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m7 8 1 1 2-2m2 1h5M7 14l1 1 2-2m2 1h5"/></g>
+   <g id="d5-pay"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></g>
+   <g id="d5-gift"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M15 5v14M2 11h13m-4 0c-5-7 5-6 0 0Zm0 0c7-6 7 3 0 0Zm0 0-3 5m3-5 3 4"/></g>
+   <g id="d5-chat"><path d="M20 15a3 3 0 0 1-3 3H8l-5 3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3Z"/><path d="M7 8h9M7 12h6"/></g>
+  </defs></svg>
+  <div class="d5-box">
+   <article class="d5-card" aria-labelledby="d5-vale">
+    <div class="d5-card-ribbon" aria-hidden="true"></div><svg class="d5-bow" viewBox="0 0 64 54" aria-hidden="true"><use href="#d5-bow-path"/></svg>
+    <img class="d5-seal" src="assets/img/logo-espaco-luna-simbolo.svg" width="56" height="56" alt="">
+    <h3 id="d5-vale">Vale Luna</h3><p class="d5-subtitle">para quem você ama</p>
+    <p class="d5-description">Um vale para um ou mais de nossos cuidados ou para um valor que a pessoa escolhe como usar.</p>
+    <ul class="d5-items">
+     <li><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-calendar"/></svg><span><strong>Validade:</strong> 30 dias</span></li>
+     <li><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-mail"/></svg><span><strong>Entrega:</strong> arte digital enviada pelo WhatsApp, pronta para mandar</span></li>
+     <li><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-luna"/></svg><span><strong>Agendamento:</strong> quem ganha marca o dia pelo WhatsApp, conforme a agenda.</span></li>
+    </ul>
+    <div class="d5-stub"><p class="d5-tag">Vale Luna</p><a class="d5-cta luna-btn-ink" data-cta="presentear-vale" data-msg="2" href="https://wa.me/5513996017770?text=Oi!%20Vi%20o%20site%20e%20quero%20dar%20um%20Vale%20Luna%20de%20presente.%20Pode%20me%20explicar%20como%20funciona%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L.2 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4H12c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.3-8.4ZM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.4 4.6Zm5.4-7.3c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg><span class="luna-btn-ink__label">Quero dar um Vale Luna</span></a></div>
+   </article>
+   <article class="d5-card" aria-labelledby="d5-empresas">
+    <div class="d5-card-ribbon" aria-hidden="true"></div><svg class="d5-bow" viewBox="0 0 64 54" aria-hidden="true"><use href="#d5-bow-path"/></svg>
+    <img class="d5-seal" src="assets/img/logo-espaco-luna-simbolo.svg" width="56" height="56" alt="">
+    <h3 id="d5-empresas">Pausa Luna para Empresas</h3>
+    <p class="d5-description">Para agradecer a equipe no fim de ano, no aniversário de colaboradores ou em datas como o Dia da Mulher. Você escolhe o cuidado e a quantidade; a gente prepara os vales.</p>
+    <ul class="d5-items">
+     <li><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-gift"/></svg><span>Vale com o nome ou a logo da empresa</span></li>
+     <li><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-list"/></svg><span>Nota fiscal</span></li>
+     <li><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-calendar"/></svg><span><strong>Prazo para preparar os vales:</strong> até 2 dias</span></li>
+    </ul>
+    <div class="d5-stub"><p class="d5-tag">Pausa Luna para Empresas</p><a class="d5-cta luna-btn-ink" data-cta="presentear-empresas" data-msg="3" href="https://wa.me/5513996017770?text=Oi!%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento%20da%20Pausa%20Luna%20para%20presentear%20a%20equipe%20da%20minha%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L.2 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4H12c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.3-8.4ZM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.4 4.6Zm5.4-7.3c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg><span class="luna-btn-ink__label">Quero presentear minha equipe</span></a></div>
+   </article>
+  </div>
+  <div class="d5-how"><h3>Como comprar pelo WhatsApp, em 4 passos</h3>
+   <ol class="d5-steps">
+    <li class="d5-step"><div class="d5-step-mark" aria-hidden="true"><svg class="d5-icon" viewBox="0 0 24 24"><use href="#d5-chat"/></svg></div><p>Chame no WhatsApp pelo botão e diga que quer um vale (ou vários, para a empresa).</p></li>
+    <li class="d5-step"><div class="d5-step-mark" aria-hidden="true"><svg class="d5-icon" viewBox="0 0 24 24"><use href="#d5-list"/></svg></div><p>Escolha o cuidado ou o valor. Se tiver dúvida, a gente ajuda a escolher pelo jeito de quem vai ganhar.</p></li>
+    <li class="d5-step"><div class="d5-step-mark" aria-hidden="true"><svg class="d5-icon" viewBox="0 0 24 24"><use href="#d5-pay"/></svg></div><p>Faça o pagamento por Pix ou cartão.</p></li>
+    <li class="d5-step"><div class="d5-step-mark" aria-hidden="true"><svg class="d5-icon" viewBox="0 0 24 24"><use href="#d5-gift"/></svg></div><p>Receba o vale pronto para entregar, com o nome de quem vai ganhar.</p></li>
+   </ol>
+   <p class="d5-close"><svg class="d5-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#d5-luna"/></svg><span>Quem ganha marca o dia pelo WhatsApp, conforme a agenda.</span></p>
+  </div>
+ </div>
+</section>
 <!-- DOBRA 6: #avaliacoes | Avaliações do Google -->
 <!-- DOBRA 7: #quem-cuida | Quem cuida de você -->
 <!-- DOBRA 8: #como-chegar | Endereço, FAQ e rodapé -->
@@ -738,5 +850,33 @@ function updateScroll(){syncFloating();floater.classList.toggle('is-open',forced
   if(document.hidden)cards.forEach(card=>card.classList.remove('d4-near'));
   else cards.forEach(card=>{observer.unobserve(card);observer.observe(card);});
  });
+})();
+// Dobra 5: mola do Preços Comparativo Interativo, adaptada aos dois cartões.
+(() => {
+ const section=document.querySelector('.d5-section'),box=section.querySelector('.d5-box'),heads=[...box.querySelectorAll('.d5-card')];
+ const frame=document.createElement('span');frame.className='d5-frame';frame.setAttribute('aria-hidden','true');box.prepend(frame);
+ let fx=0,fw=10,fy=0,fh=10,vx=0,vw=0,vy=0,vh=0,tx=0,tw=10,ty=0,th=10,raf=0,last=0,sel=0,visible=false;
+ const still=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.contains('motion-off');
+ function target(i){const h=heads[i];tx=h.offsetLeft;tw=h.offsetWidth;ty=h.offsetTop;th=h.offsetHeight;}
+ function paintFrame(){frame.style.transform='translate3d('+fx.toFixed(1)+'px,'+fy.toFixed(1)+'px,0)';frame.style.width=Math.max(10,fw).toFixed(1)+'px';frame.style.height=Math.max(10,fh).toFixed(1)+'px';}
+ function loop(now){
+  raf=0;
+  if(still()||!visible){snap();return;}
+  const dt=Math.min(.034,Math.max(.001,(now-last)/1000));last=now;
+  vx+=((tx-fx)*210-vx*22)*dt;fx+=vx*dt;vw+=((tw-fw)*210-vw*22)*dt;fw+=vw*dt;
+  vy+=((ty-fy)*210-vy*22)*dt;fy+=vy*dt;vh+=((th-fh)*210-vh*22)*dt;fh+=vh*dt;
+  paintFrame();
+  if(Math.abs(tx-fx)+Math.abs(tw-fw)+Math.abs(ty-fy)+Math.abs(th-fh)>.3||Math.abs(vx)+Math.abs(vw)+Math.abs(vy)+Math.abs(vh)>2)raf=requestAnimationFrame(loop);
+  else snap();
+ }
+ function snap(){fx=tx;fw=tw;fy=ty;fh=th;vx=vw=vy=vh=0;paintFrame();}
+ function wake(){if(still()||!visible){snap();return;}if(!raf){last=performance.now();raf=requestAnimationFrame(loop);}}
+ function focusCol(i){sel=i;target(i);wake();}
+ heads.forEach((h,i)=>{h.addEventListener('pointerenter',()=>focusCol(i));h.addEventListener('pointerdown',()=>focusCol(i),{passive:true});h.addEventListener('focusin',()=>focusCol(i));});
+ function measure(){target(sel);cancelAnimationFrame(raf);raf=0;snap();}
+ new ResizeObserver(measure).observe(box);
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(!visible){cancelAnimationFrame(raf);raf=0;}else measure();}).observe(section);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0;snap();}});
+ measure();
 })();
 </script></body></html>
