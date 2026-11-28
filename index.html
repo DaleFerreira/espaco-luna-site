@@ -199,6 +199,51 @@ button,a{touch-action:manipulation}
 .d3-dialog .d3-media{margin-inline:auto}
 .d3-figure:has(.d3-preview) .d3-caption{display:none}
 .d3-dialog .d3-figure{align-self:center;width:auto}.d3-preview ol{font-size:clamp(12px,.9vw,14px)!important;line-height:1.45}
+/* Dobra 4: Bento Grid Vivo © 2026 Upward Creative Academy, adaptado para o Luna.
+   Reuso da grade, cartões flex, borda, cantos, elevação e pausa fora da tela. */
+.d4-section{background:#ffffff;padding:clamp(52px,6.5vw,112px) 0;scroll-margin-top:clamp(90px,10vw,130px)}
+.d4-wrap{width:min(1440px,92vw);margin:0 auto}
+.d4-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:clamp(16px,3vw,40px);margin:0 0 clamp(26px,3vw,46px)}
+.d4-title{margin:0;max-width:17ch;font:300 clamp(34px,3.8vw,60px)/1.08 Fraunces,serif;letter-spacing:-.035em;color:#4a3434}
+.d4-lead{max-width:39ch;margin:0;color:#5e4846;font-size:clamp(16px,1.2vw,18px);line-height:1.7}
+.d4-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"duas duas balanco escalda" "duas duas balanco secagem" "lavat lavat aroma aroma";grid-auto-rows:minmax(clamp(220px,18vw,280px),auto);gap:clamp(12px,1.4vw,22px)}
+.d4-card{position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;padding:clamp(18px,2vw,30px);border-radius:clamp(20px,2vw,30px);background:#fffaf8;box-shadow:0 0 0 1px #efdcd7,0 1px 2px #4a34340a;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.d4-card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px #efdcd7,0 22px 40px -22px #b4625a45}
+.d4-card h3{margin:0;font:400 clamp(22px,1.8vw,28px)/1.15 Fraunces,serif;letter-spacing:-.02em;color:#4a3434;text-wrap:balance}
+.d4-card p{margin:clamp(10px,1vw,16px) 0 0;color:#5e4846;font:400 clamp(15px,1.05vw,17px)/1.65 Manrope,sans-serif}
+.d4-duas{grid-area:duas;background:#fdf1ee;justify-content:center;padding:clamp(26px,3.8vw,60px)}
+.d4-duas h3{font-size:clamp(32px,3vw,48px);max-width:17ch}.d4-duas p{max-width:36ch}
+.d4-balanco{grid-area:balanco}.d4-lavat{grid-area:lavat}.d4-escalda{grid-area:escalda}.d4-aroma{grid-area:aroma}.d4-secagem{grid-area:secagem;background:#fdf1ee}
+.d4-photo{overflow:hidden;border-radius:clamp(12px,1.2vw,20px);margin:0 0 clamp(16px,1.5vw,24px);background:#fdf1ee;isolation:isolate}
+.d4-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.d4-card:hover .d4-photo img{transform:scale(1.04)}
+.d4-balanco .d4-photo{flex:1;min-height:clamp(220px,23vw,360px)}
+.d4-balanco .d4-photo{position:relative}.d4-sway{position:absolute;inset:0;transform-origin:50% 0;animation:d4-sway 10s ease-in-out infinite alternate}.d4-sway img{object-position:center 48%;scale:1.04}
+.d4-escalda .d4-photo{height:clamp(110px,10vw,160px)}.d4-escalda img{object-position:center 65%}
+.d4-lavat,.d4-aroma{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(18px,2vw,30px)}
+.d4-lavat .d4-photo,.d4-aroma .d4-photo{height:100%;min-height:clamp(180px,16vw,250px);margin:0}
+.d4-icon{display:block;width:clamp(44px,5vw,72px);height:clamp(44px,5vw,72px);fill:none;stroke:#ef968e;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;margin:0 0 clamp(16px,2vw,28px)}
+.d4-meeting{width:clamp(150px,19vw,280px);height:clamp(90px,12vw,170px);margin-bottom:clamp(22px,3vw,48px);stroke-width:1;overflow:visible}
+.d4-meet-left{animation:d4-meet-left 7s ease-in-out infinite alternate}.d4-meet-right{animation:d4-meet-right 7s ease-in-out infinite alternate}
+.d4-water{width:clamp(60px,7vw,100px);height:clamp(16px,2vw,24px);margin:clamp(12px,1vw,16px) 0 0;stroke:#dcebf3;stroke-width:2}.d4-water path{stroke-dasharray:32 8;animation:d4-water 12s linear infinite}
+.d4-steam{stroke:#dcebf3;width:clamp(44px,4vw,60px);height:clamp(44px,4vw,60px);margin-bottom:clamp(12px,1vw,18px)}.d4-steam path{animation:d4-steam 6s ease-in-out infinite}.d4-steam path:nth-child(2){animation-delay:-2s}.d4-steam path:nth-child(3){animation-delay:-4s}
+.d4-close{text-align:center;margin:clamp(38px,5vw,80px) auto 0;max-width:1000px;font:italic 300 clamp(30px,3.3vw,52px)/1.3 Fraunces,serif;color:#4a3434;text-wrap:balance}.d4-close .d4-icon{margin:0 auto clamp(14px,2vw,26px)}.d4-signature{color:#b4625a}
+.d4-ready .d4-card{opacity:0;translate:0 20px;transition:opacity .85s ease,translate .85s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;transition-delay:var(--d4-delay,0s),var(--d4-delay,0s),0s,0s}.d4-ready .d4-card.d4-revealed{opacity:1;translate:0 0}
+.d4-card:not(.d4-near) *{animation-play-state:paused!important}
+@keyframes d4-sway{from{transform:rotate(-1deg)}to{transform:rotate(1deg)}}
+@keyframes d4-water{to{stroke-dashoffset:-80}}
+@keyframes d4-steam{0%,100%{transform:translateY(3px);opacity:.5}50%{transform:translateY(-4px);opacity:1}}
+@keyframes d4-meet-left{from{transform:translateX(-6px)}to{transform:translateX(0)}}
+@keyframes d4-meet-right{from{transform:translateX(6px)}to{transform:translateX(0)}}
+@media(min-width:768px) and (max-width:1023px){.d4-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"duas balanco" "escalda balanco" "lavat lavat" "aroma secagem";grid-auto-rows:minmax(clamp(230px,28vw,300px),auto)}.d4-aroma{display:flex}.d4-aroma .d4-photo{width:100%;height:clamp(130px,18vw,180px);min-height:0}.d4-head{align-items:start}.d4-title{max-width:15ch}.d4-lead{max-width:32ch}}
+@media(max-width:767px){.d4-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"duas duas" "balanco escalda" "lavat lavat" "secagem aroma";grid-auto-rows:auto}.d4-head{display:block}.d4-lead{margin-top:clamp(18px,4vw,26px);max-width:44ch}.d4-card{padding:clamp(14px,3vw,22px)}.d4-card h3{font-size:clamp(21px,4.5vw,28px)}.d4-card p{font-size:clamp(15px,2vw,16px);line-height:1.6}.d4-duas{padding:clamp(24px,6vw,38px)}.d4-duas h3{font-size:clamp(30px,6vw,40px)}.d4-meeting{width:clamp(130px,35vw,200px);height:clamp(76px,20vw,110px);margin-bottom:clamp(18px,4vw,28px)}.d4-balanco .d4-photo{flex:none;min-height:0;height:clamp(150px,38vw,250px)}.d4-sway{min-height:0}.d4-escalda .d4-photo{height:clamp(150px,38vw,250px)}.d4-lavat{gap:clamp(14px,3vw,22px);grid-template-columns:1fr}.d4-lavat .d4-photo{height:clamp(150px,43vw,280px);min-height:0}.d4-aroma{display:flex}.d4-aroma .d4-photo{width:100%;height:clamp(90px,24vw,160px);min-height:0}.d4-steam{margin-bottom:clamp(10px,2vw,16px)}}
+@media(max-width:359px){.d4-grid{grid-template-areas:"duas duas" "balanco balanco" "escalda escalda" "lavat lavat" "secagem aroma"}.d4-balanco,.d4-escalda{display:grid;grid-template-columns:.8fr 1fr;gap:clamp(12px,3vw,18px);align-items:start}.d4-balanco .d4-photo,.d4-escalda .d4-photo{height:100%;min-height:clamp(230px,65vw,270px);margin:0}.d4-escalda .d4-water{grid-column:2}.d4-secagem h3,.d4-aroma h3{font-size:clamp(20px,5vw,22px)}}
+@media(max-height:500px) and (min-width:600px){.d4-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"duas balanco escalda" "lavat aroma secagem";grid-auto-rows:auto}.d4-section{padding-block:clamp(32px,5vw,52px)}.d4-head{display:flex;align-items:end}.d4-title{max-width:16ch;font-size:clamp(30px,4vw,40px)}.d4-lead{max-width:32ch}.d4-card{padding:clamp(16px,2vw,22px)}.d4-duas h3{font-size:clamp(28px,3vw,34px)}.d4-lavat,.d4-aroma{display:flex}.d4-photo,.d4-balanco .d4-photo,.d4-escalda .d4-photo,.d4-lavat .d4-photo,.d4-aroma .d4-photo{width:100%;height:clamp(120px,17vw,160px);min-height:0;flex:none;margin:0 0 clamp(12px,2vw,18px)}.d4-meeting{height:clamp(60px,8vw,90px);width:clamp(120px,16vw,170px)}}
+.motion-off .d4-section *{animation:none!important;transition:none!important}.motion-off .d4-card{opacity:1;translate:none;transform:none}.motion-off .d4-photo img{transform:none}
+@media(prefers-reduced-motion:reduce){.d4-section *{animation:none!important;transition:none!important}.d4-card{opacity:1!important;translate:none!important;transform:none!important}.d4-photo img{transform:none!important}}
+/* Ajuste do lead (28/11/2026): no computador o cartão das duas profissionais tinha muito vazio; ilustração e texto maiores */
+@media(min-width:1024px){.d4-duas .d4-meeting{width:clamp(240px,24vw,440px);height:clamp(130px,13vw,240px);margin-bottom:clamp(28px,3vw,48px)}.d4-duas p{font-size:clamp(17px,1.25vw,21px);max-width:34ch}}
+/* Ajuste do lead (28/11/2026): cartão da secagem centralizado na vertical quando a linha fica mais alta (tablet) */.d4-secagem{justify-content:center}
 </style><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a class="brand" href="#inicio" aria-label="Espaço Luna, Spa e Bem-Estar"><img class="brand-logo" src="assets/img/logo-espaco-luna-horizontal.svg" width="136" height="46" alt="Espaço Luna, Spa e Bem-Estar"></a>
 <!-- Menu preparado para as próximas dobras:
 <nav class="navigation" id="navegacao" aria-label="Menu principal"><a href="#primeira-vez">Primeira vez</a><a href="#cuidados">Cuidados</a><a href="#experiencia">Experiência</a><a href="#presentear">Presentear</a><a href="#avaliacoes">Avaliações</a><a href="#como-chegar">Como chegar</a></nav><button type="button" class="menu-toggle" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false"><span></span><span></span></button>
@@ -397,6 +442,39 @@ button,a{touch-action:manipulation}
 </div><dialog class="d3-dialog" aria-label="Detalhe do cuidado"><span class="d3-handle" aria-hidden="true"></span><button class="d3-dialog-close" type="button" aria-label="Fechar cuidado" autofocus>×</button><div class="d3-dialog-content"><div class="d3-sheet-host"></div></div></dialog></section>
 
 <!-- DOBRA 4: #experiencia | A experiência Luna -->
+<section class="d4-section" id="experiencia" aria-labelledby="d4-title">
+ <div class="d4-wrap">
+  <header class="d4-head"><h2 class="d4-title" id="d4-title">O que você só encontra aqui</h2><p class="d4-lead">Cada detalhe do Luna foi pensado para uma coisa: você chegar com o dia nas costas e sair leve.</p></header>
+  <div class="d4-grid">
+   <article class="d4-card d4-duas">
+    <svg class="d4-icon d4-meeting" viewBox="0 0 200 110" aria-hidden="true"><path class="d4-meet-left" d="M12 82C25 82 31 70 36 55S51 25 67 30c16 5 17 33 33 36M20 92c22-1 28-20 40-26 12-6 26 10 40 0"/><path class="d4-meet-right" d="M188 82c-13 0-19-12-24-27S149 25 133 30c-16 5-17 33-33 36m80 26c-22-1-28-20-40-26-12-6-26 10-40 0"/><path d="M92 19a12 12 0 0 0 17 15 14 14 0 0 1-17-15Z"/></svg>
+    <h3>Duas profissionais ao mesmo tempo</h3><p>Na Massagem Acolhedora, uma cuida da cabeça e a outra do corpo. Você só precisa estar ali.</p>
+   </article>
+   <article class="d4-card d4-balanco">
+    <div class="d4-photo"><div class="d4-sway"><img src="assets/img/experiencia/balanco-480.webp" loading="lazy" decoding="async" width="470" height="840" alt="Sala do Espaço Luna com o balanço da massagem suspensa"></div></div>
+    <div><h3>Massagem suspensa no balanço</h3><p>Com o corpo apoiado no balanço, a massagem acontece com você quase flutuando. Uma leveza que muita gente nunca sentiu.</p></div>
+   </article>
+   <article class="d4-card d4-lavat">
+    <div class="d4-photo"><img src="assets/img/experiencia/lavatorio-480.webp" srcset="assets/img/experiencia/lavatorio-480.webp 480w, assets/img/experiencia/lavatorio-800.webp 800w" sizes="(min-width:1024px) 24vw, (min-width:768px) 44vw, 92vw" loading="lazy" decoding="async" width="1350" height="869" alt="Lavatório de head spa com torneira, cabelo apoiado e toalha, sem rosto visível"></div>
+    <div><h3>Maca com lavatório de head spa</h3><p>A cabeça fica confortavelmente apoiada no lavatório, com o corpo todo deitado.</p></div>
+   </article>
+   <article class="d4-card d4-escalda">
+    <div class="d4-photo"><img src="assets/img/experiencia/escalda-480.webp" loading="lazy" decoding="async" width="468" height="840" alt="Pés na água com espuma e arco dourado do escalda-pés"></div>
+    <div><h3>Escalda-pés</h3><p>Água morna nos pés enquanto o resto do corpo é cuidado. Parece pouco, até você sentir.</p></div>
+    <svg class="d4-icon d4-water" viewBox="0 0 100 24" aria-hidden="true"><path d="M-20 9Q-10 1 0 9T20 9T40 9T60 9T80 9T100 9T120 9M-20 19Q-10 11 0 19T20 19T40 19T60 19T80 19T100 19T120 19"/></svg>
+   </article>
+   <article class="d4-card d4-secagem">
+    <svg class="d4-icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 17h23a10 10 0 0 1 0 20H12Zm0 0v20m9 0 5 16h9l-5-16M39 22h5m-5 10h5m5-11c4-4 6 3 11-1m-11 8c4-4 6 3 11-1m-11 8c4-4 6 3 11-1"/><circle cx="23" cy="27" r="5"/></svg>
+    <h3>Secagem inclusa no head spa</h3><p>Você não sai de cabelo molhado. Sai pronta para o resto do dia.</p>
+   </article>
+   <article class="d4-card d4-aroma">
+    <div class="d4-photo"><img src="assets/img/experiencia/aroma-480.webp" loading="lazy" decoding="async" width="600" height="539" alt="Rosas rosas e brancas na parede iluminada do Espaço Luna"></div>
+    <div><svg class="d4-icon d4-steam" viewBox="0 0 60 60" aria-hidden="true"><path d="M16 48c-12-12 12-18 0-34"/><path d="M30 48c-12-12 12-18 0-34"/><path d="M44 48c-12-12 12-18 0-34"/></svg><h3>Aroma e ambiente</h3><p>Luz baixa, música calma e um cheiro que as clientes sempre comentam: “o lugar é muito cheiroso”.</p></div>
+   </article>
+  </div>
+  <p class="d4-close"><svg class="d4-icon" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 58C20 59 12 44 12 36c13 0 22 7 28 22Zm0 0c20 1 28-14 28-22-13 0-22 7-28 22Zm0 0C25 43 29 28 40 17c11 11 15 26 0 41Z"/></svg>Luna Head Spa: <span class="d4-signature">onde relaxar vira essência.</span></p>
+ </div>
+</section>
 <!-- DOBRA 5: #presentear | Vale Luna e Pausa Luna -->
 <!-- DOBRA 6: #avaliacoes | Avaliações do Google -->
 <!-- DOBRA 7: #quem-cuida | Quem cuida de você -->
@@ -641,5 +719,24 @@ function updateScroll(){syncFloating();floater.classList.toggle('is-open',forced
  const requested=params.get('cuidado'),requestedRow=rows.find(b=>b.dataset.detail===requested),requestedTab=requestedRow?.closest('[data-group]').dataset.group||params.get('aba');
  setTab(tabs.find(b=>b.dataset.filter===requestedTab)||tabs[0]);
  if(requestedRow){open(requestedRow);requestAnimationFrame(()=>section.scrollIntoView({behavior:'instant',block:'start'}));}else if(requestedTab)requestAnimationFrame(()=>section.scrollIntoView({behavior:'instant',block:'start'}));
+})();
+// Dobra 4: revelação escalonada e pausa por cartão, adaptadas do Bento Grid Vivo.
+(() => {
+ const section=document.querySelector('.d4-section');
+ if(!section || !('IntersectionObserver' in window))return;
+ section.classList.add('d4-ready');
+ const cards=[...section.querySelectorAll('.d4-card')];
+ cards.forEach((card,i)=>card.style.setProperty('--d4-delay',Math.min(i*.09,.36)+'s'));
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   entry.target.classList.toggle('d4-near',entry.isIntersecting && !document.hidden);
+   if(entry.isIntersecting)entry.target.classList.add('d4-revealed');
+  });
+ },{threshold:0});
+ cards.forEach(card=>observer.observe(card));
+ document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)cards.forEach(card=>card.classList.remove('d4-near'));
+  else cards.forEach(card=>{observer.unobserve(card);observer.observe(card);});
+ });
 })();
 </script></body></html>
