@@ -362,6 +362,42 @@ button,a{touch-action:manipulation}
 @media(prefers-reduced-motion:reduce){.d6-button.luna-btn-ink:hover{background:var(--blush-50);color:var(--rose)}}
 /* Ajuste do lead (28/11/2026): temas e rótulo "Avaliação no Google" estavam com 11-12px; mínimo 13px */.d6-pill{font-size:clamp(13px,.9vw,15px)!important}.d6-source{font-size:13px!important}
 /* Ajuste do lead (28/11/2026, pedido do Dale): foto de perfil do Google no lugar da inicial, mesmo tamanho, borda fina blush */.d6-avatar{flex:none;display:block;width:clamp(34px,3vw,42px);height:clamp(34px,3vw,42px);border-radius:50%;object-fit:cover;border:1.5px solid #f6ccc6;background:var(--blush-50)}
+
+/* Dobra 7: arco, órbita e soft-note da dobra 1; caixa contact da Entretempo. */
+.d7-section{position:relative;isolation:isolate;background:#ffffff;padding:clamp(56px,7vw,120px) 0;scroll-margin-top:110px}
+.d7-layout{width:min(1440px,92vw);margin:auto;display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);gap:clamp(28px,4vw,76px);align-items:center;position:relative}
+.d7-moon{position:absolute;right:2%;top:2%;width:clamp(110px,16vw,300px);height:auto;opacity:.13;z-index:-1;pointer-events:none}
+.d7-portrait-group{position:relative;min-width:0;padding:12px 12px 40px}
+.d7-visual{position:relative;isolation:isolate}
+.d7-image-shell{height:100%;border-radius:250px 250px 40px 40px;background:var(--blush);overflow:hidden;padding:7px;aspect-ratio:3/4}
+.d7-image-inner{height:100%;border-radius:244px 244px 34px 34px;overflow:hidden;position:relative;background:linear-gradient(155deg,#fdf1ee,#ffffff)}
+.d7-photo{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.d7-composition{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;gap:clamp(12px,2vw,30px)}
+.d7-symbol{width:46%;height:auto;opacity:.9;position:relative}
+.d7-portrait-name{font:400 clamp(48px,6vw,90px)/1 'Pinyon Script',cursive;color:#b4625a;position:relative}
+.d7-crescent{position:absolute;width:82%;height:82%;color:#ef968e;inset:9%;pointer-events:none}
+.d7-orbit-line{position:absolute;inset:8px 7px 12px;border:1px solid var(--sky);border-radius:45% 55% 48% 52%;transform:rotate(-5deg);z-index:-1;pointer-events:none}
+.d7-soft-note{position:absolute;right:0;bottom:12px;background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(14px,1.5vw,22px);box-shadow:0 8px 26px #b4625a0c;animation:d7-drift-soft 6s var(--ease) infinite alternate;width:clamp(220px,23vw,310px);z-index:1}
+@keyframes d7-drift-soft{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-9px) rotate(2deg)}}
+.d7-contact{position:relative;min-width:0;background:#fdf1ee;padding:clamp(28px,3.3vw,62px);border-radius:40px 170px 40px 40px;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(18px,2vw,30px)}
+.d7-title{font:400 clamp(32px,3.4vw,56px)/1.12 Fraunces,serif;letter-spacing:-.035em;color:var(--ink);margin:0;max-width:15ch;text-wrap:balance}
+.d7-copy{font-size:clamp(15px,.35vw + 12px,19px);line-height:1.75;max-width:56ch}
+.d7-copy p{margin:0}.d7-copy p+p{margin-top:1em}
+.d7-signature{margin:0;color:#8a716e;font:400 13px/1.5 Manrope,sans-serif}
+.d7-signature-name{display:block;font:400 clamp(48px,4.8vw,72px)/1.05 'Pinyon Script',cursive;color:#b4625a;margin-bottom:4px}
+.d7-quote{margin:0;min-width:0}.d7-quote blockquote{margin:0 0 14px;font:italic 400 clamp(17px,.5vw + 13px,22px)/1.5 Fraunces,serif;color:var(--ink)}
+.d7-quote figcaption{display:flex;gap:10px;align-items:center;font:400 13px/1.5 Manrope,sans-serif;color:var(--muted)}
+.d7-avatar{width:36px;height:36px;object-fit:cover;border-radius:50%;border:1px solid #f6ccc6;flex-shrink:0}
+.d7-author{display:block;font-weight:600;color:var(--text)}
+.d7-adriana{border-top:1px solid var(--line);padding-top:clamp(16px,2vw,26px);width:100%}
+.d7-cta{min-height:52px;max-width:100%;padding:16px clamp(12px,1.4vw,24px);font-size:clamp(13px,1.1vw,17px);gap:8px}
+.d7-cta .luna-btn-ink__label{white-space:nowrap;min-width:0}
+@media(min-width:768px) and (max-width:1023px){.d7-layout{grid-template-columns:minmax(0,.44fr) minmax(0,.56fr);gap:24px}.d7-contact{padding:28px 22px;border-radius:40px 100px 40px 40px}.d7-portrait-group{padding:10px 6px 80px}.d7-soft-note{bottom:12px;width:95%}.d7-cta{font-size:12px;padding-inline:10px;gap:6px}.d7-cta svg{width:16px;height:16px}}
+@media(max-width:767px){.d7-layout{grid-template-columns:minmax(0,1fr);gap:24px}.d7-portrait-group,.d7-contact{display:contents}.d7-visual{order:1;width:clamp(220px,70vw,320px);justify-self:center;margin:0 0 12px}.d7-title{order:2;max-width:18ch}.d7-copy{order:3;font-size:16px}.d7-signature{order:4}.d7-soft-note{order:5;position:static;width:100%;animation:none}.d7-adriana{order:6}.d7-cta{order:7;width:100%;font-size:clamp(13px,3.5vw,16px);padding:16px 12px}.d7-portrait-name{font-size:clamp(48px,14vw,65px)}.d7-quote blockquote{font-size:19px}}
+@media(max-width:359px){.d7-cta .luna-btn-ink__label{white-space:normal}.d7-cta{padding-inline:18px;font-size:14px}}
+@media(orientation:landscape) and (max-height:500px){.d7-section{padding:36px 0;scroll-margin-top:76px}.d7-layout{grid-template-columns:minmax(0,.38fr) minmax(0,.62fr);gap:24px;align-items:start}.d7-portrait-group{display:block;position:sticky;top:90px;padding:6px 0 0}.d7-visual{width:min(100%,210px);margin:auto}.d7-contact{display:flex;padding:24px;border-radius:32px 80px 32px 32px;gap:16px}.d7-title{font-size:30px}.d7-copy{font-size:14px;line-height:1.55}.d7-soft-note{position:relative;bottom:auto;right:auto;width:100%;margin:20px 0 0;animation:none}.d7-quote blockquote{font-size:17px}.d7-cta{font-size:13px;width:100%;padding-inline:10px}.d7-portrait-name{font-size:50px}}
+@media(prefers-reduced-motion:reduce){.d7-soft-note{animation:none}}
+/* Ajuste do lead (28/11/2026): "Paulina" aparecia duas vezes (no arco e na assinatura); fica só na assinatura. O arco mostra o símbolo e a lua, maiores e centralizados */.d7-portrait-name{display:none!important}.d7-symbol{width:clamp(120px,58%,300px)!important;height:auto}.d7-portrait-group{justify-content:center}
 </style><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a class="brand" href="#inicio" aria-label="Espaço Luna, Spa e Bem-Estar"><img class="brand-logo" src="assets/img/logo-espaco-luna-horizontal.svg" width="136" height="46" alt="Espaço Luna, Spa e Bem-Estar"></a>
 <!-- Menu preparado para as próximas dobras:
 <nav class="navigation" id="navegacao" aria-label="Menu principal"><a href="#primeira-vez">Primeira vez</a><a href="#cuidados">Cuidados</a><a href="#experiencia">Experiência</a><a href="#presentear">Presentear</a><a href="#avaliacoes">Avaliações</a><a href="#como-chegar">Como chegar</a></nav><button type="button" class="menu-toggle" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false"><span></span><span></span></button>
@@ -733,6 +769,40 @@ button,a{touch-action:manipulation}
 </section>
 <!-- AVALIACOES:FIM -->
 <!-- DOBRA 7: #quem-cuida | Quem cuida de você -->
+<section class="d7-section" id="quem-cuida" aria-labelledby="d7-title">
+  <svg class="d7-moon" viewBox="0 0 200 200" fill="none" aria-hidden="true"><path d="M147 22A82 82 0 1 0 177 154A78 78 0 0 1 147 22Z" stroke="#f6ccc6" stroke-width="2"/></svg>
+  <div class="d7-layout">
+    <div class="d7-portrait-group">
+      <!-- FOTO DA PAULINA: salve a foto em assets/img/paulina.webp (vertical, ~900x1200) e troque a composição abaixo pela <img> comentada -->
+      <div class="d7-visual">
+        <div class="d7-image-shell"><div class="d7-image-inner">
+          <!-- <img class="d7-photo" src="assets/img/paulina.webp" width="900" height="1200" alt="Paulina, do Espaço Luna" loading="lazy" decoding="async"> -->
+          <div class="d7-composition" aria-hidden="true">
+            <svg class="d7-crescent" viewBox="0 0 300 400" fill="none"><path d="M219 44C117 0 35 93 40 207C44 320 131 378 228 330C144 342 92 280 89 198C86 115 141 47 219 44Z" stroke="currentColor" stroke-width="1.1"/></svg>
+            <img class="d7-symbol" src="assets/img/logo-espaco-luna-simbolo.svg" width="300" height="300" alt="" loading="lazy" decoding="async">
+            <span class="d7-portrait-name">Paulina</span>
+          </div>
+        </div></div>
+        <div class="d7-orbit-line" aria-hidden="true"></div>
+      </div>
+      <figure class="d7-quote d7-soft-note">
+        <blockquote>“Parabéns Paula pela educação e carinho com os seus clientes.”</blockquote>
+        <figcaption><img class="d7-avatar" src="assets/img/avaliacoes/andre-d.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span><span class="d7-author">André D.</span>Avaliação no Google</span></figcaption>
+      </figure>
+    </div>
+    <div class="d7-contact">
+      <h2 class="d7-title" id="d7-title">Prazer, eu sou a Paulina.</h2>
+      <div class="d7-copy"><p>Muita gente me conhece como Paula. Abri o Espaço Luna em outubro de 2024 com uma ideia simples: criar um lugar onde a mulher ou pessoa que cuida de todo mundo pudesse, por algumas horas, ser cuidada.</p><p>Aqui eu e nossa equipe cuidamos de você antes, durante e depois. Você entra, a gente te recebe com calma, e o resto do mundo fica do lado de fora da sala 06.</p></div>
+      <p class="d7-signature"><span class="d7-signature-name">Paulina</span>Espaço Luna</p>
+      <figure class="d7-quote d7-adriana">
+        <blockquote>“Obrigada Paula, parabéns, amei!”</blockquote>
+        <figcaption><img class="d7-avatar" src="assets/img/avaliacoes/adriana-m.webp" width="36" height="36" alt="" loading="lazy" decoding="async"><span><span class="d7-author">Adriana M.</span>Avaliação no Google</span></figcaption>
+      </figure>
+      <a class="luna-btn-ink d7-cta" data-cta="quem-cuida" data-msg="6" href="https://wa.me/5513996017770?text=Oi!%20Vi%20o%20site%20e%20quero%20conversar%20sobre%20um%20cuidado." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L.2 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4H12c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.3-8.4ZM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.4 4.6Zm5.4-7.3c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg><span class="luna-btn-ink__label">Conversar com a gente no WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- DOBRA 8: #como-chegar | Endereço, FAQ e rodapé -->
 </main><footer class="site-footer wrap" data-reveal><p>© 2026 Espaço Luna, Spa e Bem-Estar</p><button class="motion-toggle" type="button" aria-pressed="false">Pausar animações</button></footer><a class="luna-btn-ink floating-cta" data-cta="flutuante" data-msg="7" href="https://wa.me/5513996017770?text=Oi!%20Vi%20o%20site%20do%20Espa%C3%A7o%20Luna%20e%20quero%20agendar%20um%20cuidado." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L.2 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4H12c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.3-8.4ZM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.4 4.6Zm5.4-7.3c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg><span class="luna-btn-ink__label">Agendar pelo WhatsApp</span></a><aside class="help-bubble" hidden><span>Oi! Quer ajuda para escolher o seu cuidado?</span><button type="button" aria-label="Fechar ajuda">×</button></aside><script>const LUNA = {
     "whatsapp":  "5513996017770",
