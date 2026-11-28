@@ -6,17 +6,80 @@
   "atualizado_em": "2026-11-28",
   "perfil_google": "https://maps.google.com/?cid=8644836200264358766",
   "perfil_google_busca": "https://www.google.com/search?kgmid=/g/11wtxbbfs2",
-  "temas_google": ["relaxamento", "energia", "produtos", "paz", "autocuidado", "profissional excelente"],
+  "temas_google": [
+    "relaxamento",
+    "energia",
+    "produtos",
+    "paz",
+    "autocuidado",
+    "profissional excelente"
+  ],
   "avaliacoes": [
-    {"nome": "Andreza G.", "estrelas": 5, "quando": "out. 2026", "texto": "Você sente o acolhimento desde o momento que entra em contato para questionar sobre os serviços. A recepção, os cuidados, o tratamento, tudo é tão ímpar. O melhor lugar para se ter paz e tranquilidade no Guarujá. Dei um pacote de SPA pra minha mãe e ela saiu tão feliz e radiante."},
-    {"nome": "Maria Luciene L.", "estrelas": 5, "quando": "out. 2026", "texto": "Minha primeira experiência foi surreal, desde o recebimento na entrada do espaço até a saída. Ambiente acolhedor, profissional ímpar. Muito carinho em cada detalhe. Quero muito repetir esse momento em breve."},
-    {"nome": "Yahia Z.", "estrelas": 5, "quando": "nov. 2026", "texto": "O lugar não oferece apenas massagens e atividades para relaxar, mas é um espaço cheio de energia e amor. As pessoas que trabalham lá fazem isso com muito amor, carinho e paz, e você consegue sentir uma energia muito linda."},
-    {"nome": "Monica A.", "estrelas": 5, "quando": "set. 2026", "texto": "Um tratamento muito especial, profissional que trabalha com amor e empatia. Tem todo um cuidado antes, durante e depois do serviço prestado. A energia do local é surreal! Super recomendo e voltarei mais vezes com toda certeza!"},
-    {"nome": "Ana Paula B.", "estrelas": 5, "quando": "set. 2026", "texto": "Lugar maravilhoso! A gente sai totalmente relaxada! Decoração do ambiente sem igual. O lugar é muito cheiroso."},
-    {"nome": "Daguia S.", "estrelas": 5, "quando": "set. 2026", "texto": "Estive no local no dia do meu aniversário, super indico a prestação de serviço, um ambiente acolhedor e organizado, saí de lá renovada. E amei o serviço de massagem e escalda-pés, voltarei mais vezes."},
-    {"nome": "José Luiz S.", "estrelas": 5, "quando": "out. 2026", "texto": "Experiência perfeita pra quem busca um lugar calmo e tranquilo para relaxar e esquecer os problemas do dia a dia. Serviços e produtos de extrema qualidade."},
-    {"nome": "Adriana M.", "estrelas": 5, "quando": "out. 2026", "texto": "Excelente ambiente, muito relaxante e confortável. Saí do Luna muito mais leve e tranquila. Obrigada Paula, parabéns, amei!"},
-    {"nome": "André D.", "estrelas": 5, "quando": "set. 2026", "texto": "Local maravilhoso, extremo cuidado com o corpo e a alma. Recomendo muito vocês sentirem essa experiência. Parabéns Paula pela educação e carinho com os seus clientes."},
-    {"nome": "Cida R.", "estrelas": 5, "quando": "out. 2026", "texto": "Tive uma sensação maravilhosa, espero voltar novamente. Venham conhecer esse lugar especial."}
-  ]
+    {
+      "nome": "Andreza G.",
+      "estrelas": 5,
+      "quando": "out. 2026",
+      "texto": "Você sente o acolhimento desde o momento que entra em contato para questionar sobre os serviços. A recepção, os cuidados, o tratamento, tudo é tão ímpar. O melhor lugar para se ter paz e tranquilidade no Guarujá. Dei um pacote de SPA pra minha mãe e ela saiu tão feliz e radiante."
+    },
+    {
+      "nome": "Maria Luciene L.",
+      "estrelas": 5,
+      "quando": "out. 2026",
+      "texto": "Minha primeira experiência foi surreal, desde o recebimento na entrada do espaço até a saída. Ambiente acolhedor, profissional ímpar. Muito carinho em cada detalhe. Quero muito repetir esse momento em breve."
+    },
+    {
+      "nome": "Yahia Z.",
+      "estrelas": 5,
+      "quando": "nov. 2026",
+      "texto": "O lugar não oferece apenas massagens e atividades para relaxar, mas é um espaço cheio de energia e amor. As pessoas que trabalham lá fazem isso com muito amor, carinho e paz, e você consegue sentir uma energia muito linda."
+    },
+    {
+      "nome": "Monica A.",
+      "estrelas": 5,
+      "quando": "set. 2026",
+      "texto": "Um tratamento muito especial, profissional que trabalha com amor e empatia. Tem todo um cuidado antes, durante e depois do serviço prestado. A energia do local é surreal! Super recomendo e voltarei mais vezes com toda certeza!",
+      "foto": "assets/img/avaliacoes/monica-a.webp"
+    },
+    {
+      "nome": "Ana Paula B.",
+      "estrelas": 5,
+      "quando": "set. 2026",
+      "texto": "Lugar maravilhoso! A gente sai totalmente relaxada! Decoração do ambiente sem igual. O lugar é muito cheiroso.",
+      "foto": "assets/img/avaliacoes/ana-paula-b.webp"
+    },
+    {
+      "nome": "Daguia S.",
+      "estrelas": 5,
+      "quando": "set. 2026",
+      "texto": "Estive no local no dia do meu aniversário, super indico a prestação de serviço, um ambiente acolhedor e organizado, saí de lá renovada. E amei o serviço de massagem e escalda-pés, voltarei mais vezes.",
+      "foto": "assets/img/avaliacoes/daguia-s.webp"
+    },
+    {
+      "nome": "José Luiz S.",
+      "estrelas": 5,
+      "quando": "out. 2026",
+      "texto": "Experiência perfeita pra quem busca um lugar calmo e tranquilo para relaxar e esquecer os problemas do dia a dia. Serviços e produtos de extrema qualidade."
+    },
+    {
+      "nome": "Adriana M.",
+      "estrelas": 5,
+      "quando": "out. 2026",
+      "texto": "Excelente ambiente, muito relaxante e confortável. Saí do Luna muito mais leve e tranquila. Obrigada Paula, parabéns, amei!",
+      "foto": "assets/img/avaliacoes/adriana-m.webp"
+    },
+    {
+      "nome": "André D.",
+      "estrelas": 5,
+      "quando": "set. 2026",
+      "texto": "Local maravilhoso, extremo cuidado com o corpo e a alma. Recomendo muito vocês sentirem essa experiência. Parabéns Paula pela educação e carinho com os seus clientes.",
+      "foto": "assets/img/avaliacoes/andre-d.webp"
+    },
+    {
+      "nome": "Cida R.",
+      "estrelas": 5,
+      "quando": "out. 2026",
+      "texto": "Tive uma sensação maravilhosa, espero voltar novamente. Venham conhecer esse lugar especial."
+    }
+  ],
+  "_fotos": "Fotos de perfil públicas que aparecem junto de cada avaliação no Google, baixadas em 28/11/2026 (160x160, WebP). Na atualização automática, vêm de authorAttribution.photoUri. Quem não tem foto real no Google (letra colorida padrão ou imagem que não é a pessoa) fica com o círculo da inicial do site."
 }
