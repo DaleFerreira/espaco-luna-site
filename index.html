@@ -43,7 +43,64 @@
 
 /* Mancha de Tinta © 2026 Upward Creative Academy. Uso licenciado em projetos de clientes. */
 .luna-btn-ink{color:white;border:0;box-shadow:0 0 0 1.5px #b4625a;padding:15px 22px;font:600 15px/1.4 Manrope,sans-serif;letter-spacing:0;text-transform:none;transition:transform .2s var(--ease),background-color .35s var(--ease),color .35s var(--ease)}.luna-btn-ink__label{white-space:nowrap;margin:0}.luna-btn-ink::before,.luna-btn-ink__over::before{display:none}.luna-btn-ink__over{color:var(--luna-paper)}.luna-btn-ink:focus-visible{outline-color:var(--rose);box-shadow:0 0 0 1.5px #b4625a}.motion-off .luna-btn-ink__layer,.motion-off .luna-btn-ink__over,.motion-off .luna-btn-ink__drop{display:none}.motion-off .luna-btn-ink:hover{background:white;color:var(--rose)}@media(max-width:374px){.luna-btn-ink{padding-inline:10px;font-size:15px;gap:7px}}@media(prefers-reduced-motion:reduce){.luna-btn-ink__layer,.luna-btn-ink__over,.luna-btn-ink__drop{display:none}.luna-btn-ink:hover{background:white;color:var(--rose)}}/* Conter os ornamentos sem criar rolagem lateral. */
-main{overflow:clip}.hero-visual{isolation:isolate}.hero-visual:before{width:105%;height:115%;right:-3%;top:-5%;background:transparent;box-shadow:inset 36px -12px 0 var(--blush-50)}.hero-visual:after{display:none}</style></head><body id="inicio"><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a class="brand" href="#inicio" aria-label="Espaço Luna, Spa e Bem-Estar"><img class="brand-logo" src="assets/img/logo-espaco-luna-horizontal.svg" width="136" height="46" alt="Espaço Luna, Spa e Bem-Estar"></a>
+main{overflow:clip}.hero-visual{isolation:isolate}.hero-visual:before{width:105%;height:115%;right:-3%;top:-5%;background:transparent;box-shadow:inset 36px -12px 0 var(--blush-50)}.hero-visual:after{display:none}</style></head><body id="inicio"><style>
+/* Layout fluido da dobra 1; o head original permanece intacto. */
+:root{--header-inset:12px;--gutter:clamp(16px,5vw,24px);--screen:100vh;--hero-top:104px;--space:clamp(10px,1.5vw,26px)}
+@supports(height:100svh){:root{--screen:100svh}}
+.wrap{width:calc(100% - 2 * var(--gutter));max-width:min(1440px,92vw)}
+.site-header{top:max(var(--header-inset),env(safe-area-inset-top))}
+.hero{padding:calc(var(--hero-top) + env(safe-area-inset-top)) 0 max(12px,env(safe-area-inset-bottom));min-height:var(--screen);display:flex;flex-direction:column}
+.eyebrow{font-size:clamp(15px,1vw + 12px,25px);gap:clamp(6px,1vw,18px);margin:0 0 clamp(20px,3vh,36px);position:relative;z-index:1;flex-shrink:0}
+.eyebrow:before,.eyebrow:after{width:clamp(8px,1.5vw,30px)}
+.carousel-stack{flex:1;min-height:0;overflow:clip;overflow-clip-margin:8px;touch-action:pan-y}
+.slide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;gap:clamp(10px,2vh,20px);align-content:center;transform:none;transition:opacity .6s var(--ease),visibility .6s;}
+.hero-copy{align-self:center;padding:0;min-width:0}
+.hero-visual{grid-column:1;grid-row:1;height:clamp(110px,calc(var(--screen) - 540px),280px);width:100%;max-width:520px;justify-self:center;margin:0;padding:8px 8px 4px;overflow:clip;isolation:isolate}
+.hero-visual:before{inset:2px 0 0;width:100%;height:100%;box-shadow:inset 28px -12px 0 var(--blush-50)}
+.orbit-line{inset:8px 7px 12px;transform:rotate(-5deg)}
+.soft-note{right:8px;bottom:12px;padding:clamp(7px,1vw,18px) clamp(12px,1.5vw,22px);font-size:clamp(20px,1.8vw,30px)}
+h2{font-size:clamp(28px,2vw + 22px,64px);line-height:1.08;margin:0 0 var(--space)}
+.lead{font-size:clamp(15px,.28vw + 14px,19px);line-height:1.5;max-width:60ch;margin:0 0 var(--space)}
+.micro{font-size:clamp(11px,.3vw + 10px,15px);line-height:1.4;margin:clamp(8px,1.3vw,20px) 0 0}
+.badge{font-size:clamp(10px,.25vw + 9px,13px);margin-bottom:clamp(7px,1vw,18px);padding:4px 10px}
+.actions{min-width:0}
+.actions .luna-btn-ink{max-width:100%;min-height:48px;padding:clamp(12px,1vw,18px) clamp(8px,1.4vw,26px);font-size:clamp(12px,1vw + 9px,17px);gap:clamp(6px,.7vw,12px)}
+.actions .luna-btn-ink__label{min-width:0;white-space:nowrap}
+button,a{touch-action:manipulation}
+.luna-btn-ink:active,button:active{transform:scale(.97);transition-duration:0s}
+.carousel-controls{flex-shrink:0;gap:clamp(12px,2vw,28px);margin-top:clamp(4px,1vh,14px)}
+.site-footer{padding:28px calc(280px + env(safe-area-inset-right)) max(30px,env(safe-area-inset-bottom)) 0;min-height:112px}
+.floating-cta{right:max(16px,env(safe-area-inset-right));opacity:1;transition:width .4s var(--ease),transform .3s var(--ease),opacity .3s var(--ease)!important}
+.floating-cta.is-obscured{opacity:0;transform:translateY(18px);pointer-events:none;visibility:hidden}
+.floating-cta.is-obscured + .help-bubble{visibility:hidden;pointer-events:none}
+.carousel-stack.is-dragging{user-select:none;cursor:grabbing}
+.carousel-stack.is-dragging .slide{transition:none!important}
+@media(max-width:767px){.wrap{max-width:none}.site-footer{padding-right:0;padding-bottom:calc(100px + env(safe-area-inset-bottom))}.hero-enter{animation:none}}
+@media(max-width:329px){.actions .luna-btn-ink__label{white-space:normal;text-align:center}.actions .luna-btn-ink{font-size:12px}.hero{--hero-top:92px}.eyebrow{font-size:15px}}
+@media(min-width:960px){:root{--header-inset:24px}}
+@media(min-width:768px){
+ :root{--gutter:clamp(24px,4vw,72px);--hero-top:clamp(112px,13vh,148px)}
+ .hero{padding-bottom:clamp(18px,3vh,40px)}
+ .slide{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:1fr;gap:clamp(20px,3vw,64px);align-items:center}
+ .hero-visual{grid-column:2;grid-row:1;height:clamp(300px,calc(var(--screen) * .61),860px);max-height:calc(var(--screen) - var(--hero-top) - 120px);max-width:none;padding:clamp(12px,2vw,28px) clamp(10px,1.5vw,22px) 12px 0}
+ .orbit-line{inset:10px 4px 25px 0}.hero-visual:before{inset:4px 0 0}
+ .carousel-arrow{display:flex}
+}
+/* Ajuste do lead (28/11/2026): no tablet em pé o arco enche a coluna, sem faixa vazia em cima e embaixo */@media(min-width:768px) and (max-width:1023px) and (orientation:portrait){.hero-visual{height:clamp(420px,62vh,780px);height:clamp(420px,62svh,780px);max-height:none}.slide{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-height:700px) and (max-width:767px) and (orientation:portrait){
+ .hero{--hero-top:92px}.hero-visual{height:clamp(66px,calc(var(--screen) - 472px),160px)}
+ .eyebrow{margin-bottom:14px}.slide{gap:8px}h2{font-size:clamp(27px,5vw + 10px,32px);margin-bottom:9px}.lead{line-height:1.4;margin-bottom:12px}.micro{margin-top:8px}.soft-note{font-size:20px;padding:5px 10px}
+}
+@media(max-height:700px) and (min-width:768px){.hero{--hero-top:112px}.eyebrow{margin-bottom:16px}.hero-visual{height:55vh}h2{font-size:clamp(28px,3.5vw,52px)}}
+@media(orientation:landscape) and (max-height:500px){
+ .hero{--hero-top:86px;--header-inset:6px;padding-bottom:8px}.site-header{top:max(6px,env(safe-area-inset-top));padding:4px 14px}.brand-logo{height:40px}
+ .eyebrow{font-size:15px;margin-bottom:10px}.slide{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);grid-template-rows:1fr;gap:18px;align-items:center}
+ .hero-visual{grid-column:2;grid-row:1;height:calc(var(--screen) - 150px);max-height:none;padding:8px}.soft-note{display:none}
+ h2{font-size:clamp(25px,3.8vw,32px);margin-bottom:8px}.lead{font-size:13px;line-height:1.35;margin-bottom:10px}.micro{font-size:10px;margin-top:6px}.badge{margin-bottom:5px;font-size:10px;padding-block:2px}.actions .luna-btn-ink{font-size:12px;min-height:44px;padding:10px 12px}.carousel-controls{margin-top:0}.carousel-arrow{display:flex}
+}
+@media(prefers-reduced-motion:reduce){.luna-btn-ink:active,button:active{transform:none}}
+.motion-off .luna-btn-ink:active,.motion-off button:active{transform:none}
+</style><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a class="brand" href="#inicio" aria-label="Espaço Luna, Spa e Bem-Estar"><img class="brand-logo" src="assets/img/logo-espaco-luna-horizontal.svg" width="136" height="46" alt="Espaço Luna, Spa e Bem-Estar"></a>
 <!-- Menu preparado para as próximas dobras:
 <nav class="navigation" id="navegacao" aria-label="Menu principal"><a href="#primeira-vez">Primeira vez</a><a href="#cuidados">Cuidados</a><a href="#experiencia">Experiência</a><a href="#presentear">Presentear</a><a href="#avaliacoes">Avaliações</a><a href="#como-chegar">Como chegar</a></nav><button type="button" class="menu-toggle" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false"><span></span><span></span></button>
 --><a class="instagram" href="https://www.instagram.com/lunaheadspa/" target="_blank" rel="noopener" aria-label="Instagram @lunaheadspa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><span>@lunaheadspa</span></a></header>
@@ -81,21 +138,74 @@ main{overflow:clip}.hero-visual{isolation:isolate}.hero-visual:before{width:105%
     "mapa":  "https://www.google.com/maps/search/?api=1\u0026query=Espa%C3%A7o+Luna+Av.+Adhemar+de+Barros+2231+Guaruj%C3%A1"
 }; // Mensagem 5: CONFIRMAR com o Dale
 const root=document.documentElement,reduced=matchMedia('(prefers-reduced-motion: reduce)'),params=new URLSearchParams(location.search);
+let buttonObserver=null,settling=false,dragAnimations=[];
 let motionOff=reduced.matches,current=({2:1,3:2}[params.get('slide')]||0),elapsed=0,last=0,hover=false,focused=false,touching=false;
 const carousel=document.querySelector('.hero'),stack=document.querySelector('.carousel-stack'),slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.indicator')],motionButton=document.querySelector('.motion-toggle');
-const canPlay=()=>!motionOff&&!reduced.matches&&params.get('parado')!=='1'&&!document.hidden&&!hover&&!focused&&!touching;
-function show(index,user=false){current=(index+slides.length)%slides.length;elapsed=0;carousel.setAttribute('aria-live',user?'polite':'off');slides.forEach((s,i)=>{s.classList.toggle('is-active',i===current);s.inert=i!==current;s.setAttribute('aria-hidden',String(i!==current));});dots.forEach((b,i)=>{b.setAttribute('aria-current',String(i===current));b.querySelector('.progress').style.transform='scaleX('+((i===current&&!canPlay())?1:0)+')';});}
-function updateMotion(){root.classList.toggle('motion-off',motionOff);motionButton.textContent=motionOff?'Ativar animações':'Pausar animações';motionButton.setAttribute('aria-pressed',String(motionOff));last=0;show(current);}
+const canPlay=()=>!settling&&!motionOff&&!reduced.matches&&params.get('parado')!=='1'&&!document.hidden&&!hover&&!focused&&!touching;
+function show(index,user=false){requestAnimationFrame(()=>{if(buttonObserver)syncFloating();});current=(index+slides.length)%slides.length;elapsed=0;carousel.setAttribute('aria-live',user?'polite':'off');slides.forEach((s,i)=>{s.classList.toggle('is-active',i===current);s.inert=i!==current;s.setAttribute('aria-hidden',String(i!==current));});dots.forEach((b,i)=>{b.setAttribute('aria-current',String(i===current));b.querySelector('.progress').style.transform='scaleX('+((i===current&&!canPlay())?1:0)+')';});}
+function updateMotion(){if(motionOff||reduced.matches){dragAnimations.forEach(a=>a.cancel());clearDragStyles();}root.classList.toggle('motion-off',motionOff);motionButton.textContent=motionOff?'Ativar animações':'Pausar animações';motionButton.setAttribute('aria-pressed',String(motionOff));last=0;show(current);}
 updateMotion();motionButton.addEventListener('click',()=>{motionOff=!motionOff;updateMotion();});reduced.addEventListener('change',e=>{motionOff=e.matches;updateMotion();});
 function frame(now){if(last&&canPlay()){elapsed+=Math.min(now-last,100);if(elapsed>=7000)show(current+1);dots[current].querySelector('.progress').style.transform='scaleX('+elapsed/7000+')';}last=now;requestAnimationFrame(frame);}requestAnimationFrame(frame);
 carousel.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')hover=true;});carousel.addEventListener('pointerleave',()=>{hover=false;last=0;});carousel.addEventListener('focusin',()=>{focused=true;});carousel.addEventListener('focusout',()=>{queueMicrotask(()=>{focused=carousel.contains(document.activeElement);last=0;});});document.addEventListener('visibilitychange',()=>{last=0;});
 dots.forEach((b,i)=>b.addEventListener('click',()=>show(i,true)));document.querySelector('[data-prev]').addEventListener('click',()=>show(current-1,true));document.querySelector('[data-next]').addEventListener('click',()=>show(current+1,true));carousel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1),true);}});
-let start=null;stack.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){touching=true;start={x:e.clientX,y:e.clientY};}});window.addEventListener('pointerup',e=>{if(!start)return;const dx=e.clientX-start.x,dy=e.clientY-start.y;if(Math.abs(dx)>=40&&Math.abs(dx)>Math.abs(dy))show(current+(dx<0?1:-1),true);start=null;touching=false;last=0;});window.addEventListener('pointercancel',()=>{start=null;touching=false;last=0;});
+// Arrasto horizontal nativo; a captura começa somente depois de distinguir um toque.
+let drag=null,suppressClick=false,clickTimer;
+const dragMotion=()=>!motionOff&&!reduced.matches;
+function clearDragStyles(){stack.classList.remove('is-dragging');slides.forEach(s=>{s.style.transform='';s.style.opacity='';s.style.visibility='';s.style.transition='';});}
+stack.addEventListener('dragstart',e=>e.preventDefault());
+stack.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary||e.button!==0||settling)return;
+ clearTimeout(clickTimer);suppressClick=false;touching=true;
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,dx:0,max:0,t:performance.now(),lastX:e.clientX,lastT:performance.now(),velocity:0,locked:false};
+});
+stack.addEventListener('pointermove',e=>{
+ if(!drag||drag.id!==e.pointerId)return;
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y,now=performance.now();
+ drag.max=Math.max(drag.max,Math.hypot(dx,dy));
+ if(!drag.locked){
+  if(Math.abs(dy)>Math.abs(dx)&&Math.abs(dy)>=8){suppressClick=true;clickTimer=setTimeout(()=>{suppressClick=false;},450);drag=null;touching=false;last=0;return;}
+  if(Math.abs(dx)<8)return;
+  drag.locked=true;suppressClick=true;stack.setPointerCapture(e.pointerId);
+ }
+ drag.velocity=(e.clientX-drag.lastX)/Math.max(1,now-drag.lastT);drag.lastX=e.clientX;drag.lastT=now;drag.dx=dx;
+ if(!dragMotion())return;
+ const width=stack.clientWidth,offset=Math.max(-width,Math.min(width,dx)),next=(current+(dx<0?1:-1)+slides.length)%slides.length;
+ stack.classList.add('is-dragging');
+ slides.forEach((s,i)=>{s.style.visibility=i===current||i===next?'visible':'hidden';s.style.opacity=i===current?String(1-Math.min(.25,Math.abs(offset)/width*.25)):'1';s.style.transform='translateX('+(i===current?offset:offset+(dx<0?width:-width))+'px)';});
+});
+async function finishDrag(e,cancelled=false){
+ if(!drag||e.pointerId!==drag.id)return;
+ const d=drag;drag=null;touching=false;last=0;
+ if(stack.hasPointerCapture(d.id))stack.releasePointerCapture(d.id);
+ suppressClick=d.max>=8;clickTimer=setTimeout(()=>{suppressClick=false;},450);
+ if(!d.locked){clearDragStyles();return;}
+ const width=stack.clientWidth,velocity=performance.now()-d.lastT<100?d.velocity:0;
+ const change=!cancelled&&(Math.abs(d.dx)>=width*.2||(Math.abs(velocity)>.55&&Math.abs(d.dx)>16));
+ const direction=d.dx<0?1:-1,next=(current+direction+slides.length)%slides.length;
+ if(!dragMotion()){clearDragStyles();if(change)show(next,true);return;}
+ settling=true;stack.classList.remove('is-dragging');
+ const offset=Math.max(-width,Math.min(width,d.dx)),duration=change?280:420;
+ const options={duration,easing:change?'cubic-bezier(.2,.75,.15,1)':'cubic-bezier(.22,1.15,.36,1)',fill:'forwards'};
+ const animations=dragAnimations=[slides[current].animate([{transform:'translateX('+offset+'px)',opacity:1-Math.abs(offset)/width*.25},{transform:'translateX('+(change?-direction*width:0)+'px)',opacity:change?.75:1}],options),slides[next].animate([{transform:'translateX('+(offset+direction*width)+'px)'},{transform:'translateX('+(change?0:direction*width)+'px)'}],options)];
+ await Promise.all(animations.map(a=>a.finished.catch(()=>{})));
+ animations.forEach(a=>a.cancel());dragAnimations=[];clearDragStyles();settling=false;show(change?next:current,true);
+}
+stack.addEventListener('pointerup',e=>finishDrag(e));stack.addEventListener('pointercancel',e=>finishDrag(e,true));
+stack.addEventListener('lostpointercapture',e=>{if(drag&&e.target===stack&&!stack.hasPointerCapture(e.pointerId))finishDrag(e,true);});
+stack.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopImmediatePropagation();}},true);
 document.querySelectorAll('[data-cta]').forEach(a=>{a.href='https://wa.me/'+LUNA.whatsapp+'?text='+encodeURIComponent(LUNA.mensagens[a.dataset.msg]);a.addEventListener('click',()=>{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'clique_whatsapp',origem:a.dataset.cta});});});
 if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}},{threshold:.09});document.querySelectorAll('[data-reveal]').forEach((el,i)=>{el.classList.add('will-reveal');el.style.transitionDelay=`${(i%3)*70}ms`;io.observe(el);});}
 const floater=document.querySelector('.floating-cta'),bubble=document.querySelector('.help-bubble'),forced=params.get('flutuante')==='1';let seen=false,bubbleTimer;try{seen=sessionStorage.getItem('luna-ajuda')==='1';}catch(e){}
 function showBubble(){bubble.hidden=false;seen=true;try{sessionStorage.setItem('luna-ajuda','1');}catch(e){}if(!forced)bubbleTimer=setTimeout(()=>{bubble.hidden=true;},8000);}
-function updateScroll(){floater.classList.toggle('is-open',forced||scrollY>200);if(!seen&&scrollY>400)showBubble();}bubble.querySelector('button').addEventListener('click',()=>{bubble.hidden=true;clearTimeout(bubbleTimer);});window.addEventListener('scroll',updateScroll,{passive:true});if(forced)showBubble();updateScroll();
+function syncFloating(){
+ const button=slides[current].querySelector('.actions a'),r=button.getBoundingClientRect();
+ const visible=r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;
+ floater.classList.toggle('is-obscured',visible);floater.inert=visible;
+}
+buttonObserver=new IntersectionObserver(syncFloating,{threshold:[0,.01,1]});
+slides.forEach(s=>buttonObserver.observe(s.querySelector('.actions a')));syncFloating();
+window.addEventListener('resize',syncFloating,{passive:true});
+function updateScroll(){syncFloating();floater.classList.toggle('is-open',forced||scrollY>200);if(!seen&&scrollY>400)showBubble();}bubble.querySelector('button').addEventListener('click',()=>{bubble.hidden=true;clearTimeout(bubbleTimer);});window.addEventListener('scroll',updateScroll,{passive:true});if(forced)showBubble();updateScroll();
 
 (function () {
   var still = root.classList.contains('motion-off') || reduced.matches, n = 0, PI2 = Math.PI * 2, R = Math.random;
