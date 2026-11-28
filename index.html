@@ -302,6 +302,65 @@ button,a{touch-action:manipulation}
 /* Ajuste do lead (28/11/2026): o laço do envelope cobria "Vale Luna"; desce para a fita do bolso. A etiqueta azul repetia o nome do cartão; sai */
 .d5-envelope .d5-bow{top:66%!important;left:50%!important;right:auto!important;transform:translateX(-50%) rotate(-6deg)!important;z-index:3}
 .d5-tag{display:none!important}
+/* Ajuste do lead (28/11/2026, pedido do coordenador): a fita do envelope começa abaixo do "Vale Luna", sem passar pelo "L" */.d5-envelope .d5-envelope-ribbon{top:64%}.d5-envelope .d5-bow{top:58%!important}
+/* Dobra 6: Faixa de Logos Infinita, Upward Creative Academy, uso em projeto de cliente.
+   Máscara, trilha duplicada e deslocamento de meia largura reaproveitados. */
+.d6-section{position:relative;isolation:isolate;background:var(--blush-50);padding:clamp(56px,7vw,112px) 0;overflow:hidden}
+.d6-wrap{position:relative;width:min(1440px,92vw);margin-inline:auto}
+.d6-moon{position:absolute;right:clamp(-70px,-3vw,-20px);top:clamp(10px,2vw,40px);width:clamp(180px,23vw,390px);height:auto;fill:var(--blush);opacity:.2;z-index:-1;pointer-events:none}
+.d6-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,80px);margin-bottom:clamp(28px,4vw,60px)}
+.d6-title{font:400 clamp(36px,4.5vw,68px)/1.08 Fraunces,serif;letter-spacing:-.035em;color:var(--ink);margin:0;text-wrap:balance}
+.d6-rating{justify-self:end;max-width:clamp(300px,35vw,480px)}
+.d6-scoreline{display:flex;align-items:center;gap:clamp(12px,1.5vw,24px)}
+.d6-score{font:400 clamp(52px,5.5vw,80px)/1 Fraunces,serif;font-variant-numeric:lining-nums;color:var(--ink);letter-spacing:-.055em}
+.d6-stars{display:inline-flex;gap:clamp(2px,.25vw,4px);color:#d9a441;line-height:1}
+.d6-stars svg{display:block;width:clamp(15px,1.25vw,20px);height:clamp(15px,1.25vw,20px);fill:currentColor}
+.d6-scoreline .d6-stars svg{width:clamp(18px,1.7vw,24px);height:clamp(18px,1.7vw,24px)}
+.d6-total{font:400 clamp(12px,1.1vw,16px)/1.5 Manrope,sans-serif;color:var(--muted);margin:clamp(5px,.6vw,8px) 0 0}
+.d6-google{display:flex;align-items:center;gap:clamp(4px,.5vw,7px);font:400 clamp(11px,1vw,13px)/1.4 Manrope,sans-serif;color:var(--muted);margin-top:clamp(10px,1.2vw,16px)}
+.d6-google svg{width:clamp(16px,1.5vw,20px);height:clamp(16px,1.5vw,20px)}
+.d6-themes{display:flex;flex-wrap:wrap;gap:clamp(5px,.6vw,8px);list-style:none;padding:0;margin:clamp(12px,1.5vw,20px) 0 0}
+.d6-pill{padding:clamp(4px,.4vw,6px) clamp(8px,.8vw,12px);border:1px solid var(--line);border-radius:999px;background:var(--blush-50);color:var(--muted);font:400 clamp(10px,.85vw,12px)/1.5 Manrope,sans-serif}
+.d6-marquee{--d6-gap:clamp(14px,1.6vw,24px);--d6-duration:76s;--d6-fade:5%;display:grid;grid-template-columns:minmax(0,1fr);width:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--d6-fade),#000 calc(100% - var(--d6-fade)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--d6-fade),#000 calc(100% - var(--d6-fade)),transparent)}
+.d6-marquee:focus-visible{outline:2px solid var(--rose);outline-offset:-3px}
+.d6-row{display:flex;align-items:stretch;width:max-content;gap:var(--d6-gap);animation:d6-marquee-move var(--d6-duration) linear infinite;animation-play-state:paused;padding-block:clamp(4px,.6vw,8px)}
+.d6-visible .d6-row{animation-play-state:running}
+.d6-marquee:hover .d6-row,.d6-marquee:focus-within .d6-row,.d6-paused .d6-row{animation-play-state:paused}
+@keyframes d6-marquee-move{to{transform:translateX(calc(-50% - var(--d6-gap)/2))}}
+.d6-card{position:relative;isolation:isolate;flex:none;display:flex;flex-direction:column;width:clamp(280px,24vw,380px);padding:clamp(22px,2vw,30px);border:1px solid var(--line);border-radius:20px;background:var(--white);min-width:0}
+.d6-card:before{content:'\201c';position:absolute;right:clamp(14px,1.5vw,22px);top:clamp(6px,.8vw,12px);font:400 clamp(70px,6vw,96px)/1 Fraunces,serif;color:var(--blush);z-index:-1}
+.d6-quote{font:400 clamp(15px,1.1vw,16px)/1.7 Manrope,sans-serif;color:var(--text);margin:clamp(18px,1.7vw,24px) 0 clamp(22px,2vw,32px);overflow-wrap:anywhere}
+.d6-person{display:flex;gap:clamp(10px,1vw,14px);align-items:center;margin-top:auto}
+.d6-initial{flex:none;display:grid;place-items:center;width:clamp(34px,3vw,42px);height:clamp(34px,3vw,42px);border-radius:50%;background:var(--blush-50);color:var(--rose);font:400 clamp(18px,1.6vw,22px)/1 Fraunces,serif}
+.d6-name{font:400 clamp(18px,1.5vw,21px)/1.3 Fraunces,serif;color:var(--ink);margin:0;overflow-wrap:anywhere}
+.d6-when{font:400 clamp(11px,.9vw,13px)/1.5 Manrope,sans-serif;color:var(--muted);margin:clamp(3px,.3vw,5px) 0 0}
+.d6-source{font:400 clamp(10px,.8vw,11px)/1.5 Manrope,sans-serif;color:var(--muted);margin:clamp(14px,1.5vw,20px) 0 0}
+.d6-bottom{text-align:center;margin-top:clamp(28px,3.5vw,48px)}
+.d6-counter{display:none;font:400 clamp(12px,1vw,14px)/1.5 Manrope,sans-serif;color:var(--muted);margin:0 0 clamp(18px,3vw,26px)}
+.d6-button.luna-btn-ink{--luna-paper:#fff;--luna-ink:#fdf1ee;background:var(--white);color:var(--rose);border:1px solid var(--rose);box-shadow:none;font:500 clamp(15px,1.2vw,17px)/1.4 Manrope,sans-serif;padding:clamp(14px,1.3vw,19px) clamp(24px,2.5vw,38px);min-height:clamp(50px,4vw,58px)}
+.d6-button .luna-btn-ink__over{color:var(--rose)}
+.d6-button.luna-btn-ink:hover,.d6-button.luna-btn-ink:focus-visible{color:var(--rose)}
+.d6-button.luna-btn-ink:not(.luna-btn-ink--js):hover,.d6-button.luna-btn-ink:not(.luna-btn-ink--js):focus-visible,.motion-off .d6-button.luna-btn-ink:hover{background:var(--blush-50);color:var(--rose)}
+@media(min-width:768px) and (max-width:1100px){.d6-card{width:clamp(260px,38vw,340px)}}
+@media(max-width:767px){
+ .d6-head{grid-template-columns:1fr;gap:clamp(22px,6vw,36px)}.d6-rating{justify-self:start;max-width:100%}.d6-title{font-size:clamp(34px,8vw,52px)}
+ .d6-marquee{display:block;overflow-x:auto;mask-image:none;-webkit-mask-image:none;scroll-snap-type:x mandatory;scroll-padding-inline:4vw;overscroll-behavior-x:contain;scrollbar-width:none}.d6-marquee::-webkit-scrollbar{display:none}
+ .d6-row{animation:none;transform:none;padding-inline:4vw}.d6-card{width:84vw;scroll-snap-align:start}.d6-card[aria-hidden="true"]{display:none}
+ .d6-counter{display:block}.d6-button.luna-btn-ink{width:100%}.d6-bottom{margin-top:clamp(18px,5vw,28px)}
+}
+@media(orientation:landscape) and (max-height:500px) and (max-width:959px){.d6-card{width:44vw}.d6-marquee{display:block;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:4vw;mask-image:none;-webkit-mask-image:none}.d6-row{animation:none;padding-inline:4vw;transform:none}.d6-card{scroll-snap-align:start}.d6-card[aria-hidden="true"]{display:none}.d6-counter{display:block}}
+@media(min-width:768px){
+ .motion-off .d6-marquee{width:min(1440px,92vw);margin-inline:auto;mask-image:none;-webkit-mask-image:none;overflow:visible}
+ .motion-off .d6-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:auto;animation:none;transform:none;padding-inline:0}
+ .motion-off .d6-card{width:auto}.motion-off .d6-card[aria-hidden="true"]{display:none}.motion-off .d6-counter{display:none}
+}
+@media(prefers-reduced-motion:reduce) and (min-width:768px){
+ .d6-marquee{width:min(1440px,92vw);margin-inline:auto;mask-image:none;-webkit-mask-image:none;overflow:visible}
+ .d6-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:auto;animation:none;transform:none;padding-inline:0}
+ .d6-card{width:auto}.d6-card[aria-hidden="true"]{display:none}.d6-counter{display:none}
+}
+@media(prefers-reduced-motion:reduce){.d6-button.luna-btn-ink:hover{background:var(--blush-50);color:var(--rose)}}
+/* Ajuste do lead (28/11/2026): temas e rótulo "Avaliação no Google" estavam com 11-12px; mínimo 13px */.d6-pill{font-size:clamp(13px,.9vw,15px)!important}.d6-source{font-size:13px!important}
 </style><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="site-header"><a class="brand" href="#inicio" aria-label="Espaço Luna, Spa e Bem-Estar"><img class="brand-logo" src="assets/img/logo-espaco-luna-horizontal.svg" width="136" height="46" alt="Espaço Luna, Spa e Bem-Estar"></a>
 <!-- Menu preparado para as próximas dobras:
 <nav class="navigation" id="navegacao" aria-label="Menu principal"><a href="#primeira-vez">Primeira vez</a><a href="#cuidados">Cuidados</a><a href="#experiencia">Experiência</a><a href="#presentear">Presentear</a><a href="#avaliacoes">Avaliações</a><a href="#como-chegar">Como chegar</a></nav><button type="button" class="menu-toggle" aria-label="Abrir menu" aria-controls="navegacao" aria-expanded="false"><span></span><span></span></button>
@@ -589,6 +648,89 @@ button,a{touch-action:manipulation}
  </div>
 </section>
 <!-- DOBRA 6: #avaliacoes | Avaliações do Google -->
+<!-- AVALIACOES:INICIO -->
+<section id="avaliacoes" class="d6-section" aria-labelledby="d6-title">
+  <svg class="d6-moon" viewBox="0 0 200 200" aria-hidden="true"><path d="M151 27A82 82 0 1 0 173 152 78 78 0 0 1 151 27Z"/></svg>
+  <div class="d6-wrap">
+    <div class="d6-head">
+      <h2 id="d6-title" class="d6-title">Quem vem,<br>volta contando.</h2>
+      <div class="d6-rating">
+        <div class="d6-scoreline"><strong class="d6-score">5,0</strong><div><span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span><p class="d6-total">22 avaliações no Google</p></div></div>
+        <span class="d6-google"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M19 7a8 8 0 1 0 1 9v-5h-8m8 0v5"/></svg>Google</span>
+        <ul class="d6-themes" aria-label="Temas das avaliações"><li class="d6-pill">relaxamento</li><li class="d6-pill">energia</li><li class="d6-pill">produtos</li><li class="d6-pill">paz</li><li class="d6-pill">autocuidado</li><li class="d6-pill">profissional excelente</li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="d6-marquee" tabindex="0" role="region" aria-label="Avaliações de clientes, use as setas para percorrer no celular">
+    <div class="d6-row">
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Você sente o acolhimento desde o momento que entra em contato para questionar sobre os serviços. A recepção, os cuidados, o tratamento, tudo é tão ímpar. O melhor lugar para se ter paz e tranquilidade no Guarujá. Dei um pacote de SPA pra minha mãe e ela saiu tão feliz e radiante.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">A</span><div><p class="d6-name">Andreza G.</p><p class="d6-when">out. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Minha primeira experiência foi surreal, desde o recebimento na entrada do espaço até a saída. Ambiente acolhedor, profissional ímpar. Muito carinho em cada detalhe. Quero muito repetir esse momento em breve.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">M</span><div><p class="d6-name">Maria Luciene L.</p><p class="d6-when">out. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“O lugar não oferece apenas massagens e atividades para relaxar, mas é um espaço cheio de energia e amor. As pessoas que trabalham lá fazem isso com muito amor, carinho e paz, e você consegue sentir uma energia muito linda.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">Y</span><div><p class="d6-name">Yahia Z.</p><p class="d6-when">nov. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Um tratamento muito especial, profissional que trabalha com amor e empatia. Tem todo um cuidado antes, durante e depois do serviço prestado. A energia do local é surreal! Super recomendo e voltarei mais vezes com toda certeza!”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">M</span><div><p class="d6-name">Monica A.</p><p class="d6-when">set. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Lugar maravilhoso! A gente sai totalmente relaxada! Decoração do ambiente sem igual. O lugar é muito cheiroso.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">A</span><div><p class="d6-name">Ana Paula B.</p><p class="d6-when">set. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Estive no local no dia do meu aniversário, super indico a prestação de serviço, um ambiente acolhedor e organizado, saí de lá renovada. E amei o serviço de massagem e escalda-pés, voltarei mais vezes.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">D</span><div><p class="d6-name">Daguia S.</p><p class="d6-when">set. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Experiência perfeita pra quem busca um lugar calmo e tranquilo para relaxar e esquecer os problemas do dia a dia. Serviços e produtos de extrema qualidade.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">J</span><div><p class="d6-name">José Luiz S.</p><p class="d6-when">out. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Excelente ambiente, muito relaxante e confortável. Saí do Luna muito mais leve e tranquila. Obrigada Paula, parabéns, amei!”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">A</span><div><p class="d6-name">Adriana M.</p><p class="d6-when">out. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Local maravilhoso, extremo cuidado com o corpo e a alma. Recomendo muito vocês sentirem essa experiência. Parabéns Paula pela educação e carinho com os seus clientes.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">A</span><div><p class="d6-name">André D.</p><p class="d6-when">set. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+      <article class="d6-card">
+        <span class="d6-stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3L2.9 9.4l6.3-.9Z"/></svg></span>
+        <blockquote class="d6-quote">“Tive uma sensação maravilhosa, espero voltar novamente. Venham conhecer esse lugar especial.”</blockquote>
+        <div class="d6-person"><span class="d6-initial" aria-hidden="true">C</span><div><p class="d6-name">Cida R.</p><p class="d6-when">out. 2026</p></div></div>
+        <p class="d6-source">Avaliação no Google</p>
+      </article>
+    </div>
+  </div>
+  <div class="d6-wrap d6-bottom">
+    <p class="d6-counter" aria-live="polite" aria-atomic="true">1 de 10</p>
+    <a class="luna-btn-ink d6-button" href="https://maps.google.com/?cid=8644836200264358766" target="_blank" rel="noopener" data-evento="avaliacoes-google"><span class="luna-btn-ink__label">Ver todas no Google</span></a>
+  </div>
+</section>
+<!-- AVALIACOES:FIM -->
 <!-- DOBRA 7: #quem-cuida | Quem cuida de você -->
 <!-- DOBRA 8: #como-chegar | Endereço, FAQ e rodapé -->
 </main><footer class="site-footer wrap" data-reveal><p>© 2026 Espaço Luna, Spa e Bem-Estar</p><button class="motion-toggle" type="button" aria-pressed="false">Pausar animações</button></footer><a class="luna-btn-ink floating-cta" data-cta="flutuante" data-msg="7" href="https://wa.me/5513996017770?text=Oi!%20Vi%20o%20site%20do%20Espa%C3%A7o%20Luna%20e%20quero%20agendar%20um%20cuidado." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L.2 24l6.3-1.7a11.8 11.8 0 0 0 5.6 1.4H12c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.3-8.4ZM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.8 9.8 0 1 1 8.4 4.6Zm5.4-7.3c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.2c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.3 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg><span class="luna-btn-ink__label">Agendar pelo WhatsApp</span></a><aside class="help-bubble" hidden><span>Oi! Quer ajuda para escolher o seu cuidado?</span><button type="button" aria-label="Fechar ajuda">×</button></aside><script>const LUNA = {
@@ -671,7 +813,7 @@ if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>
 const floater=document.querySelector('.floating-cta'),bubble=document.querySelector('.help-bubble'),forced=params.get('flutuante')==='1';let seen=false,bubbleTimer;try{seen=sessionStorage.getItem('luna-ajuda')==='1';}catch(e){}
 function showBubble(){bubble.hidden=false;seen=true;try{sessionStorage.setItem('luna-ajuda','1');}catch(e){}if(!forced)bubbleTimer=setTimeout(()=>{bubble.hidden=true;},8000);}
 function syncFloating(){
- const visible=[...document.querySelectorAll('[data-cta]:not(.floating-cta)')].some(button=>{
+ const visible=[...document.querySelectorAll('[data-cta]:not(.floating-cta), [data-evento="avaliacoes-google"]')].some(button=>{
   if(button.closest('[inert]')||!button.getClientRects().length)return false;
   const r=button.getBoundingClientRect();
   return r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth;
@@ -679,7 +821,7 @@ function syncFloating(){
  floater.classList.toggle('is-obscured',visible);floater.inert=visible;
 }
 buttonObserver=new IntersectionObserver(syncFloating,{threshold:[0,.01,1]});
-document.querySelectorAll('[data-cta]:not(.floating-cta)').forEach(button=>buttonObserver.observe(button));syncFloating();
+document.querySelectorAll('[data-cta]:not(.floating-cta), [data-evento="avaliacoes-google"]').forEach(button=>buttonObserver.observe(button));syncFloating();
 window.addEventListener('resize',syncFloating,{passive:true});
 function updateScroll(){syncFloating();floater.classList.toggle('is-open',forced||scrollY>200);if(!seen&&scrollY>400)showBubble();}bubble.querySelector('button').addEventListener('click',()=>{bubble.hidden=true;clearTimeout(bubbleTimer);});window.addEventListener('scroll',updateScroll,{passive:true});if(forced)showBubble();updateScroll();
 
@@ -878,5 +1020,21 @@ function updateScroll(){syncFloating();floater.classList.toggle('is-open',forced
  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(!visible){cancelAnimationFrame(raf);raf=0;}else measure();}).observe(section);
  document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0;snap();}});
  measure();
+})();
+// Dobra 6: duplicação da Faixa de Logos Infinita, com cópias fora da acessibilidade.
+(() => {
+ const section=document.querySelector('#avaliacoes'),marquee=section.querySelector('.d6-marquee'),row=section.querySelector('.d6-row'),cards=Array.from(row.children),counter=section.querySelector('.d6-counter');
+ // O CSS anda metade da largura e recomeça, exatamente como a faixa da biblioteca.
+ if(!row.dataset.d6Ready){row.dataset.d6Ready='1';cards.forEach(item=>{const copy=item.cloneNode(true);copy.setAttribute('aria-hidden','true');copy.setAttribute('inert','');row.appendChild(copy);});}
+ let inView=false;
+ function pause(){section.classList.toggle('d6-visible',inView);section.classList.toggle('d6-paused',document.hidden);}
+ new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;pause();},{threshold:0}).observe(marquee);
+ document.addEventListener('visibilitychange',pause);
+ function updateCounter(){let closest=0,distance=Infinity;const edge=marquee.getBoundingClientRect().left+innerWidth*.04;cards.forEach((card,i)=>{const d=Math.abs(card.getBoundingClientRect().left-edge);if(d<distance){distance=d;closest=i;}});counter.textContent=(closest+1)+' de '+cards.length;}
+ marquee.addEventListener('scroll',updateCounter,{passive:true});
+ marquee.addEventListener('keydown',event=>{if(getComputedStyle(marquee).overflowX!=='auto'||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const current=Number(counter.textContent.split(' ')[0])-1;const next=event.key==='Home'?0:event.key==='End'?cards.length-1:Math.max(0,Math.min(cards.length-1,current+(event.key==='ArrowRight'?1:-1)));marquee.scrollTo({left:cards[next].offsetLeft-cards[0].offsetLeft,behavior:reduced.matches||root.classList.contains('motion-off')?'instant':'smooth'});});
+ window.addEventListener('resize',updateCounter,{passive:true});
+ new MutationObserver(()=>{marquee.scrollLeft=0;updateCounter();}).observe(root,{attributes:true,attributeFilter:['class']});
+ section.querySelector('[data-evento="avaliacoes-google"]').addEventListener('click',()=>{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'clique_google_avaliacoes'});});
 })();
 </script></body></html>
