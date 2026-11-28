@@ -1,560 +1,549 @@
 [
     {
-        "aba":  "head-spa",
-        "nome":  "Head Spa Relaxamento",
-        "preco":  170,
-        "duracao":  "30 min",
-        "pessoas":  1,
-        "descricao":  "A porta de entrada do head spa: lavagem no lavatório próprio, massagem no couro cabeludo e cheiro bom no ar. Você sai de cabelo seco e cabeça leve.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "uma pausa no meio da semana.",
-        "legenda_video":  "30 minutos em que a sua cabeça só descansa.",
-        "roteiro_video":  [
-                              "Cliente deitando na maca com o lavatório.",
-                              "Água morna e espuma no couro cabeludo (close das mãos).",
-                              "Massagem com as pontas dos dedos.",
-                              "Secagem e o sorriso no espelho."
-                          ],
-        "slug":  "head-spa-relaxamento",
-        "video":  "assets/videos/head-spa-relaxamento.mp4",
-        "capa":  "assets/videos/head-spa-relaxamento.webp"
+        "aba": "head-spa",
+        "nome": "Head Spa Relaxamento",
+        "preco": 170,
+        "duracao": "30 min",
+        "pessoas": 1,
+        "descricao": "A porta de entrada do head spa: lavagem no lavatório próprio, massagem no couro cabeludo e cheiro bom no ar. Você sai de cabelo seco e cabeça leve.",
+        "confirmar": [],
+        "ideal_para": "uma pausa no meio da semana.",
+        "legenda_video": "30 minutos em que a sua cabeça só descansa.",
+        "roteiro_video": [
+            "Cliente deitando na maca com o lavatório.",
+            "Água morna e espuma no couro cabeludo (close das mãos).",
+            "Massagem com as pontas dos dedos.",
+            "Secagem e o sorriso no espelho."
+        ],
+        "slug": "head-spa-relaxamento",
+        "video": "assets/videos/head-spa-relaxamento.mp4",
+        "capa": "assets/videos/head-spa-relaxamento.webp",
+        "foto": "assets/img/cuidados/head-spa-relaxamento.webp"
     },
     {
-        "aba":  "head-spa",
-        "nome":  "Head Spa com Tratamento Capilar",
-        "preco":  260,
-        "duracao":  "45 min",
-        "pessoas":  1,
-        "descricao":  "O ritual de relaxamento com um tratamento para os fios, escolhido para o seu tipo de cabelo. Relaxa você e cuida do cabelo no mesmo horário.",
-        "confirmar":  [
-                          "CONFIRMAR quais produtos"
-                      ],
-        "ideal_para":  "quem quer juntar pausa e cuidado com os fios.",
-        "legenda_video":  "Relaxa você, cuida dos fios.",
-        "roteiro_video":  [
-                              "Lavagem no lavatório.",
-                              "Aplicação do tratamento mecha a mecha.",
-                              "Massagem enquanto o produto age.",
-                              "Secagem mostrando o brilho dos fios."
-                          ],
-        "slug":  "head-spa-com-tratamento-capilar",
-        "video":  "assets/videos/head-spa-com-tratamento-capilar.mp4",
-        "capa":  "assets/videos/head-spa-com-tratamento-capilar.webp"
+        "aba": "head-spa",
+        "nome": "Head Spa com Tratamento Capilar",
+        "preco": 260,
+        "duracao": "45 min",
+        "pessoas": 1,
+        "descricao": "O ritual de relaxamento com um tratamento para os fios, escolhido para o seu tipo de cabelo. Relaxa você e cuida do cabelo no mesmo horário.",
+        "confirmar": [
+            "CONFIRMAR quais produtos"
+        ],
+        "ideal_para": "quem quer juntar pausa e cuidado com os fios.",
+        "legenda_video": "Relaxa você, cuida dos fios.",
+        "roteiro_video": [
+            "Lavagem no lavatório.",
+            "Aplicação do tratamento mecha a mecha.",
+            "Massagem enquanto o produto age.",
+            "Secagem mostrando o brilho dos fios."
+        ],
+        "slug": "head-spa-com-tratamento-capilar",
+        "video": "assets/videos/head-spa-com-tratamento-capilar.mp4",
+        "capa": "assets/videos/head-spa-com-tratamento-capilar.webp"
     },
     {
-        "aba":  "head-spa",
-        "nome":  "Head Spa com Ozonioterapia",
-        "preco":  290,
-        "duracao":  "45 min",
-        "pessoas":  1,
-        "descricao":  "O ritual de head spa com ozônio aplicado no couro cabeludo, para uma sensação de limpeza e frescor.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "quem gosta da sensação de couro cabeludo fresquinho.",
-        "legenda_video":  "Frescor que começa na raiz.",
-        "roteiro_video":  [
-                              "Lavagem no lavatório.",
-                              "O aparelho de ozônio passando pelo couro cabeludo.",
-                              "Massagem final.",
-                              "Secagem."
-                          ],
-        "slug":  "head-spa-com-ozonioterapia",
-        "video":  "assets/videos/head-spa-com-ozonioterapia.mp4",
-        "capa":  "assets/videos/head-spa-com-ozonioterapia.webp"
+        "aba": "head-spa",
+        "nome": "Head Spa com Ozonioterapia",
+        "preco": 290,
+        "duracao": "45 min",
+        "pessoas": 1,
+        "descricao": "O ritual de head spa com ozônio aplicado no couro cabeludo, para uma sensação de limpeza e frescor.",
+        "confirmar": [],
+        "ideal_para": "quem gosta da sensação de couro cabeludo fresquinho.",
+        "legenda_video": "Frescor que começa na raiz.",
+        "roteiro_video": [
+            "Lavagem no lavatório.",
+            "O aparelho de ozônio passando pelo couro cabeludo.",
+            "Massagem final.",
+            "Secagem."
+        ],
+        "slug": "head-spa-com-ozonioterapia",
+        "video": "assets/videos/head-spa-com-ozonioterapia.mp4",
+        "capa": "assets/videos/head-spa-com-ozonioterapia.webp"
     },
     {
-        "aba":  "head-spa",
-        "nome":  "Head Spa Relaxamento com Escalda-Pés",
-        "preco":  280,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Enquanto a cabeça é cuidada, os pés descansam na água morna. O corpo inteiro entende que é hora de parar.",
-        "confirmar":  [
-                          "CONFIRMAR o que vai na água: sais, ervas, flores"
-                      ],
-        "ideal_para":  "quem chega depois de um dia inteiro em pé.",
-        "legenda_video":  "Da cabeça aos pés, tudo desacelera.",
-        "roteiro_video":  [
-                              "Pés entrando no escalda-pés.",
-                              "Água morna e espuma no couro cabeludo.",
-                              "Close da água e das mãos na massagem.",
-                              "Secagem e a cliente se levantando leve."
-                          ],
-        "slug":  "head-spa-relaxamento-com-escalda-pes",
-        "video":  "assets/videos/head-spa-relaxamento-com-escalda-pes.mp4",
-        "capa":  "assets/videos/head-spa-relaxamento-com-escalda-pes.webp"
+        "aba": "head-spa",
+        "nome": "Head Spa Relaxamento com Escalda-Pés",
+        "preco": 280,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Enquanto a cabeça é cuidada, os pés descansam na água morna. O corpo inteiro entende que é hora de parar.",
+        "confirmar": [
+            "CONFIRMAR o que vai na água: sais, ervas, flores"
+        ],
+        "ideal_para": "quem chega depois de um dia inteiro em pé.",
+        "legenda_video": "Da cabeça aos pés, tudo desacelera.",
+        "roteiro_video": [
+            "Pés entrando no escalda-pés.",
+            "Água morna e espuma no couro cabeludo.",
+            "Close da água e das mãos na massagem.",
+            "Secagem e a cliente se levantando leve."
+        ],
+        "slug": "head-spa-relaxamento-com-escalda-pes",
+        "video": "assets/videos/head-spa-relaxamento-com-escalda-pes.mp4",
+        "capa": "assets/videos/head-spa-relaxamento-com-escalda-pes.webp"
     },
     {
-        "aba":  "head-spa",
-        "nome":  "Head Spa com Terapia Capilar e Óleos Essenciais",
-        "preco":  320,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Uma hora de ritual sem pressa, com óleos essenciais e uma massagem demorada no couro cabeludo.",
-        "confirmar":  [
-                          "CONFIRMAR quais"
-                      ],
-        "ideal_para":  "quem quer o ritual com calma, sem olhar o relógio.",
-        "legenda_video":  "Uma hora com cheiro de pausa.",
-        "roteiro_video":  [
-                              "Os frascos de óleo e o gotejar na mão.",
-                              "Óleo aplicado no couro cabeludo.",
-                              "Massagem lenta.",
-                              "Lavagem e secagem."
-                          ],
-        "slug":  "head-spa-com-terapia-capilar-e-oleos-essenciais",
-        "video":  "assets/videos/head-spa-com-terapia-capilar-e-oleos-essenciais.mp4",
-        "capa":  "assets/videos/head-spa-com-terapia-capilar-e-oleos-essenciais.webp"
+        "aba": "head-spa",
+        "nome": "Head Spa com Terapia Capilar e Óleos Essenciais",
+        "preco": 320,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Uma hora de ritual sem pressa, com óleos essenciais e uma massagem demorada no couro cabeludo.",
+        "confirmar": [
+            "CONFIRMAR quais"
+        ],
+        "ideal_para": "quem quer o ritual com calma, sem olhar o relógio.",
+        "legenda_video": "Uma hora com cheiro de pausa.",
+        "roteiro_video": [
+            "Os frascos de óleo e o gotejar na mão.",
+            "Óleo aplicado no couro cabeludo.",
+            "Massagem lenta.",
+            "Lavagem e secagem."
+        ],
+        "slug": "head-spa-com-terapia-capilar-e-oleos-essenciais",
+        "video": "assets/videos/head-spa-com-terapia-capilar-e-oleos-essenciais.mp4",
+        "capa": "assets/videos/head-spa-com-terapia-capilar-e-oleos-essenciais.webp"
     },
     {
-        "aba":  "head-spa",
-        "nome":  "Head Spa com Terapia Capilar e Argila",
-        "preco":  390,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "O ritual mais completo para a cabeça: óleos essenciais, argila no couro cabeludo e massagem, para uma sensação de limpeza e leveza.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "uma data especial ou para dar de presente.",
-        "legenda_video":  "Óleo, argila e uma hora só sua.",
-        "roteiro_video":  [
-                              "A argila sendo preparada na tigela.",
-                              "Aplicação no couro cabeludo.",
-                              "Massagem e enxágue no lavatório.",
-                              "Secagem."
-                          ],
-        "slug":  "head-spa-com-terapia-capilar-e-argila",
-        "video":  "assets/videos/head-spa-com-terapia-capilar-e-argila.mp4",
-        "capa":  "assets/videos/head-spa-com-terapia-capilar-e-argila.webp"
+        "aba": "head-spa",
+        "nome": "Head Spa com Terapia Capilar e Argila",
+        "preco": 390,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "O ritual mais completo para a cabeça: óleos essenciais, argila no couro cabeludo e massagem, para uma sensação de limpeza e leveza.",
+        "confirmar": [],
+        "ideal_para": "uma data especial ou para dar de presente.",
+        "legenda_video": "Óleo, argila e uma hora só sua.",
+        "roteiro_video": [
+            "A argila sendo preparada na tigela.",
+            "Aplicação no couro cabeludo.",
+            "Massagem e enxágue no lavatório.",
+            "Secagem."
+        ],
+        "slug": "head-spa-com-terapia-capilar-e-argila",
+        "video": "assets/videos/head-spa-com-terapia-capilar-e-argila.mp4",
+        "capa": "assets/videos/head-spa-com-terapia-capilar-e-argila.webp"
     },
     {
-        "aba":  "hidratacao",
-        "nome":  "Hidratação Capilar com Massagem",
-        "preco":  180,
-        "duracao":  "30 min",
-        "pessoas":  1,
-        "descricao":  "Hidratação dos fios com massagem no couro cabeludo: cuidado de salão com jeito de spa.",
-        "confirmar":  [
-                          "CONFIRMAR em quais cuidados entra",
-                          "CONFIRMAR se vale também para a hidratação"
-                      ],
-        "ideal_para":  "manter os fios bonitos entre um head spa e outro.",
-        "legenda_video":  "Fios macios, cabeça leve.",
-        "roteiro_video":  [
-                              "Lavagem no lavatório.",
-                              "Máscara de hidratação aplicada nos fios.",
-                              "Massagem no couro cabeludo.",
-                              "Fios secos e soltos."
-                          ],
-        "slug":  "hidratacao-capilar-com-massagem",
-        "video":  "assets/videos/hidratacao-capilar-com-massagem.mp4",
-        "capa":  "assets/videos/hidratacao-capilar-com-massagem.webp"
+        "aba": "hidratacao",
+        "nome": "Hidratação Capilar com Massagem",
+        "preco": 180,
+        "duracao": "30 min",
+        "pessoas": 1,
+        "descricao": "Hidratação dos fios com massagem no couro cabeludo: cuidado de salão com jeito de spa.",
+        "confirmar": [
+            "CONFIRMAR em quais cuidados entra",
+            "CONFIRMAR se vale também para a hidratação"
+        ],
+        "ideal_para": "manter os fios bonitos entre um head spa e outro.",
+        "legenda_video": "Fios macios, cabeça leve.",
+        "roteiro_video": [
+            "Lavagem no lavatório.",
+            "Máscara de hidratação aplicada nos fios.",
+            "Massagem no couro cabeludo.",
+            "Fios secos e soltos."
+        ],
+        "slug": "hidratacao-capilar-com-massagem",
+        "video": "assets/videos/hidratacao-capilar-com-massagem.mp4",
+        "capa": "assets/videos/hidratacao-capilar-com-massagem.webp"
     },
     {
-        "aba":  "hidratacao",
-        "nome":  "Hidratação com Tratamento (cabelo curto)",
-        "preco":  200,
-        "duracao":  "45 min",
-        "pessoas":  1,
-        "descricao":  "Hidratação com um tratamento escolhido para o seu fio, com massagem. Valor para cabelo curto.",
-        "confirmar":  [
-                          "CONFIRMAR quais",
-                          "CONFIRMAR em quais cuidados entra",
-                          "CONFIRMAR se vale também para a hidratação"
-                      ],
-        "ideal_para":  "fios ressecados que pedem um cuidado a mais.",
-        "legenda_video":  "Um cuidado a mais para os seus fios.",
-        "roteiro_video":  [
-                              "Conversa sobre o fio e escolha do produto.",
-                              "Aplicação mecha a mecha.",
-                              "Massagem enquanto age.",
-                              "Enxágue e fios secos."
-                          ],
-        "slug":  "hidratacao-com-tratamento-cabelo-curto",
-        "video":  "assets/videos/hidratacao-com-tratamento-cabelo-curto.mp4",
-        "capa":  "assets/videos/hidratacao-com-tratamento-cabelo-curto.webp"
+        "aba": "hidratacao",
+        "nome": "Hidratação com Tratamento (cabelo curto)",
+        "preco": 200,
+        "duracao": "45 min",
+        "pessoas": 1,
+        "descricao": "Hidratação com um tratamento escolhido para o seu fio, com massagem. Valor para cabelo curto.",
+        "confirmar": [
+            "CONFIRMAR quais",
+            "CONFIRMAR em quais cuidados entra",
+            "CONFIRMAR se vale também para a hidratação"
+        ],
+        "ideal_para": "fios ressecados que pedem um cuidado a mais.",
+        "legenda_video": "Um cuidado a mais para os seus fios.",
+        "roteiro_video": [
+            "Conversa sobre o fio e escolha do produto.",
+            "Aplicação mecha a mecha.",
+            "Massagem enquanto age.",
+            "Enxágue e fios secos."
+        ],
+        "slug": "hidratacao-com-tratamento-cabelo-curto",
+        "video": "assets/videos/hidratacao-com-tratamento-cabelo-curto.mp4",
+        "capa": "assets/videos/hidratacao-com-tratamento-cabelo-curto.webp"
     },
     {
-        "aba":  "hidratacao",
-        "nome":  "Hidratação com Tratamento (cabelo médio)",
-        "preco":  230,
-        "duracao":  "45 min",
-        "pessoas":  1,
-        "descricao":  "O mesmo cuidado, com o valor para cabelo médio.",
-        "confirmar":  [
-                          "CONFIRMAR em quais cuidados entra",
-                          "CONFIRMAR se vale também para a hidratação"
-                      ],
-        "ideal_para":  "fios ressecados que pedem um cuidado a mais.",
-        "legenda_video":  "Um cuidado a mais para os seus fios.",
-        "roteiro_video":  [
-                              "Conversa sobre o fio e escolha do produto.",
-                              "Aplicação mecha a mecha.",
-                              "Massagem enquanto age.",
-                              "Enxágue e fios secos."
-                          ],
-        "slug":  "hidratacao-com-tratamento-cabelo-medio",
-        "video":  "assets/videos/hidratacao-com-tratamento-cabelo-medio.mp4",
-        "capa":  "assets/videos/hidratacao-com-tratamento-cabelo-medio.webp"
+        "aba": "hidratacao",
+        "nome": "Hidratação com Tratamento (cabelo médio)",
+        "preco": 230,
+        "duracao": "45 min",
+        "pessoas": 1,
+        "descricao": "O mesmo cuidado, com o valor para cabelo médio.",
+        "confirmar": [
+            "CONFIRMAR em quais cuidados entra",
+            "CONFIRMAR se vale também para a hidratação"
+        ],
+        "ideal_para": "fios ressecados que pedem um cuidado a mais.",
+        "legenda_video": "Um cuidado a mais para os seus fios.",
+        "roteiro_video": [
+            "Conversa sobre o fio e escolha do produto.",
+            "Aplicação mecha a mecha.",
+            "Massagem enquanto age.",
+            "Enxágue e fios secos."
+        ],
+        "slug": "hidratacao-com-tratamento-cabelo-medio",
+        "video": "assets/videos/hidratacao-com-tratamento-cabelo-medio.mp4",
+        "capa": "assets/videos/hidratacao-com-tratamento-cabelo-medio.webp"
     },
     {
-        "aba":  "hidratacao",
-        "nome":  "Hidratação com Tratamento (cabelo longo)",
-        "preco":  250,
-        "duracao":  "45 min",
-        "pessoas":  1,
-        "descricao":  "O mesmo cuidado, com o valor para cabelo longo.",
-        "confirmar":  [
-                          "CONFIRMAR em quais cuidados entra",
-                          "CONFIRMAR se vale também para a hidratação"
-                      ],
-        "ideal_para":  "fios longos que pedem um cuidado a mais.",
-        "legenda_video":  "Um cuidado a mais para os seus fios.",
-        "roteiro_video":  [
-                              "Conversa sobre o fio e escolha do produto.",
-                              "Aplicação mecha a mecha.",
-                              "Massagem enquanto age.",
-                              "Enxágue e fios secos."
-                          ],
-        "slug":  "hidratacao-com-tratamento-cabelo-longo",
-        "video":  "assets/videos/hidratacao-com-tratamento-cabelo-longo.mp4",
-        "capa":  "assets/videos/hidratacao-com-tratamento-cabelo-longo.webp"
+        "aba": "hidratacao",
+        "nome": "Hidratação com Tratamento (cabelo longo)",
+        "preco": 250,
+        "duracao": "45 min",
+        "pessoas": 1,
+        "descricao": "O mesmo cuidado, com o valor para cabelo longo.",
+        "confirmar": [
+            "CONFIRMAR em quais cuidados entra",
+            "CONFIRMAR se vale também para a hidratação"
+        ],
+        "ideal_para": "fios longos que pedem um cuidado a mais.",
+        "legenda_video": "Um cuidado a mais para os seus fios.",
+        "roteiro_video": [
+            "Conversa sobre o fio e escolha do produto.",
+            "Aplicação mecha a mecha.",
+            "Massagem enquanto age.",
+            "Enxágue e fios secos."
+        ],
+        "slug": "hidratacao-com-tratamento-cabelo-longo",
+        "video": "assets/videos/hidratacao-com-tratamento-cabelo-longo.mp4",
+        "capa": "assets/videos/hidratacao-com-tratamento-cabelo-longo.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Quick Massage",
-        "preco":  140,
-        "duracao":  "30 min",
-        "pessoas":  1,
-        "descricao":  "Massagem rápida nas costas, ombros e pescoço, para soltar a tensão do dia.",
-        "confirmar":  [
-                          "CONFIRMAR: na cadeira ou na maca"
-                      ],
-        "ideal_para":  "uma pausa curta, no almoço ou depois do trabalho.",
-        "legenda_video":  "30 minutos para os ombros descerem.",
-        "roteiro_video":  [
-                              "Cliente se acomodando.",
-                              "Mãos nos ombros e no pescoço.",
-                              "Movimentos nas costas.",
-                              "Cliente se espreguiçando no fim."
-                          ],
-        "slug":  "quick-massage",
-        "video":  "assets/videos/quick-massage.mp4",
-        "capa":  "assets/videos/quick-massage.webp"
+        "aba": "massagem-terapias",
+        "nome": "Quick Massage",
+        "preco": 140,
+        "duracao": "30 min",
+        "pessoas": 1,
+        "descricao": "Massagem rápida nas costas, ombros e pescoço, para soltar a tensão do dia.",
+        "confirmar": [
+            "CONFIRMAR: na cadeira ou na maca"
+        ],
+        "ideal_para": "uma pausa curta, no almoço ou depois do trabalho.",
+        "legenda_video": "30 minutos para os ombros descerem.",
+        "roteiro_video": [
+            "Cliente se acomodando.",
+            "Mãos nos ombros e no pescoço.",
+            "Movimentos nas costas.",
+            "Cliente se espreguiçando no fim."
+        ],
+        "slug": "quick-massage",
+        "video": "assets/videos/quick-massage.mp4",
+        "capa": "assets/videos/quick-massage.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Massagem Relaxante",
-        "preco":  190,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Uma hora de movimentos lentos e firmes, com óleo cheiroso e música baixa, para o corpo lembrar como é estar solto.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "quem anda cansada e só quer desligar.",
-        "legenda_video":  "Uma hora para o corpo desligar.",
-        "roteiro_video":  [
-                              "Óleo aquecido nas mãos.",
-                              "Movimentos longos nas costas.",
-                              "Braços e pernas.",
-                              "A sala com luz baixa no fim."
-                          ],
-        "slug":  "massagem-relaxante",
-        "video":  "assets/videos/massagem-relaxante.mp4",
-        "capa":  "assets/videos/massagem-relaxante.webp"
+        "aba": "massagem-terapias",
+        "nome": "Massagem Relaxante",
+        "preco": 190,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Uma hora de movimentos lentos e firmes, com óleo cheiroso e música baixa, para o corpo lembrar como é estar solto.",
+        "confirmar": [],
+        "ideal_para": "quem anda cansada e só quer desligar.",
+        "legenda_video": "Uma hora para o corpo desligar.",
+        "roteiro_video": [
+            "Óleo aquecido nas mãos.",
+            "Movimentos longos nas costas.",
+            "Braços e pernas.",
+            "A sala com luz baixa no fim."
+        ],
+        "slug": "massagem-relaxante",
+        "video": "assets/videos/massagem-relaxante.mp4",
+        "capa": "assets/videos/massagem-relaxante.webp",
+        "foto": "assets/img/cuidados/massagem-relaxante.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Drenagem Linfática",
-        "preco":  200,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Movimentos suaves e ritmados, que trazem uma sensação de leveza ao corpo e às pernas.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "quem passa o dia sentada ou em pé.",
-        "legenda_video":  "Leveza em movimentos suaves.",
-        "roteiro_video":  [
-                              "Mãos começando pelas pernas.",
-                              "Movimentos ritmados, em close.",
-                              "Braços e abdômen.",
-                              "Cliente se levantando."
-                          ],
-        "slug":  "drenagem-linfatica",
-        "video":  "assets/videos/drenagem-linfatica.mp4",
-        "capa":  "assets/videos/drenagem-linfatica.webp"
+        "aba": "massagem-terapias",
+        "nome": "Drenagem Linfática",
+        "preco": 200,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Movimentos suaves e ritmados, que trazem uma sensação de leveza ao corpo e às pernas.",
+        "confirmar": [],
+        "ideal_para": "quem passa o dia sentada ou em pé.",
+        "legenda_video": "Leveza em movimentos suaves.",
+        "roteiro_video": [
+            "Mãos começando pelas pernas.",
+            "Movimentos ritmados, em close.",
+            "Braços e abdômen.",
+            "Cliente se levantando."
+        ],
+        "slug": "drenagem-linfatica",
+        "video": "assets/videos/drenagem-linfatica.mp4",
+        "capa": "assets/videos/drenagem-linfatica.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Massagem com Balanço (Drenagem e Relaxante)",
-        "preco":  230,
-        "duracao":  "1h30",
-        "pessoas":  1,
-        "descricao":  "A massagem suspensa: você fica apoiada no balanço e, com o corpo solto, recebe drenagem e relaxamento. Uma leveza difícil de explicar até sentir.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "quem quer uma experiência diferente de tudo que já fez.",
-        "legenda_video":  "Já imaginou receber massagem flutuando?",
-        "roteiro_video":  [
-                              "O balanço montado na sala.",
-                              "Cliente se acomodando, com apoio da profissional.",
-                              "Movimentos de drenagem com o corpo suspenso.",
-                              "Cliente relaxada no fim."
-                          ],
-        "slug":  "massagem-com-balanco-drenagem-e-relaxante",
-        "video":  "assets/videos/massagem-com-balanco-drenagem-e-relaxante.mp4",
-        "capa":  "assets/videos/massagem-com-balanco-drenagem-e-relaxante.webp"
+        "aba": "massagem-terapias",
+        "nome": "Massagem com Balanço (Drenagem e Relaxante)",
+        "preco": 230,
+        "duracao": "1h30",
+        "pessoas": 1,
+        "descricao": "A massagem suspensa: você fica apoiada no balanço e, com o corpo solto, recebe drenagem e relaxamento. Uma leveza difícil de explicar até sentir.",
+        "confirmar": [],
+        "ideal_para": "quem quer uma experiência diferente de tudo que já fez.",
+        "legenda_video": "Já imaginou receber massagem flutuando?",
+        "roteiro_video": [
+            "O balanço montado na sala.",
+            "Cliente se acomodando, com apoio da profissional.",
+            "Movimentos de drenagem com o corpo suspenso.",
+            "Cliente relaxada no fim."
+        ],
+        "slug": "massagem-com-balanco-drenagem-e-relaxante",
+        "video": "assets/videos/massagem-com-balanco-drenagem-e-relaxante.mp4",
+        "capa": "assets/videos/massagem-com-balanco-drenagem-e-relaxante.webp",
+        "foto": "assets/img/cuidados/massagem-com-balanco-drenagem-e-relaxante.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Pedras Quentes",
-        "preco":  250,
-        "duracao":  "1h30",
-        "pessoas":  1,
-        "descricao":  "Pedras aquecidas deslizam pelo corpo e o calor convida cada parte a se soltar.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "corpos cansados que pedem um relaxamento mais profundo.",
-        "legenda_video":  "O calor que convida a soltar.",
-        "roteiro_video":  [
-                              "Pedras aquecendo.",
-                              "Pedras posicionadas nas costas.",
-                              "Pedras deslizando com óleo.",
-                              "Close da cliente relaxada."
-                          ],
-        "slug":  "pedras-quentes",
-        "video":  "assets/videos/pedras-quentes.mp4",
-        "capa":  "assets/videos/pedras-quentes.webp"
+        "aba": "massagem-terapias",
+        "nome": "Pedras Quentes",
+        "preco": 250,
+        "duracao": "1h30",
+        "pessoas": 1,
+        "descricao": "Pedras aquecidas deslizam pelo corpo e o calor convida cada parte a se soltar.",
+        "confirmar": [],
+        "ideal_para": "corpos cansados que pedem um relaxamento mais profundo.",
+        "legenda_video": "O calor que convida a soltar.",
+        "roteiro_video": [
+            "Pedras aquecendo.",
+            "Pedras posicionadas nas costas.",
+            "Pedras deslizando com óleo.",
+            "Close da cliente relaxada."
+        ],
+        "slug": "pedras-quentes",
+        "video": "assets/videos/pedras-quentes.mp4",
+        "capa": "assets/videos/pedras-quentes.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Ventosaterapia",
-        "preco":  200,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Ventosas fazem uma leve sucção na pele, junto com a massagem, para soltar costas e ombros. Podem ficar marquinhas que somem em alguns dias.",
-        "confirmar":  [
-                          "CONFIRMAR"
-                      ],
-        "ideal_para":  "quem sente as costas pesadas.",
-        "legenda_video":  "Para as costas que carregam tudo.",
-        "roteiro_video":  [
-                              "As ventosas organizadas.",
-                              "Aplicação nas costas.",
-                              "Ventosas deslizando com óleo.",
-                              "Massagem final."
-                          ],
-        "slug":  "ventosaterapia",
-        "video":  "assets/videos/ventosaterapia.mp4",
-        "capa":  "assets/videos/ventosaterapia.webp"
+        "aba": "massagem-terapias",
+        "nome": "Ventosaterapia",
+        "preco": 200,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Ventosas fazem uma leve sucção na pele, junto com a massagem, para soltar costas e ombros. Podem ficar marquinhas que somem em alguns dias.",
+        "confirmar": [
+            "CONFIRMAR"
+        ],
+        "ideal_para": "quem sente as costas pesadas.",
+        "legenda_video": "Para as costas que carregam tudo.",
+        "roteiro_video": [
+            "As ventosas organizadas.",
+            "Aplicação nas costas.",
+            "Ventosas deslizando com óleo.",
+            "Massagem final."
+        ],
+        "slug": "ventosaterapia",
+        "video": "assets/videos/ventosaterapia.mp4",
+        "capa": "assets/videos/ventosaterapia.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Auriculoterapia",
-        "preco":  140,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Estímulo de pontos da orelha com sementes ou cristais, uma técnica tradicional usada como apoio ao relaxamento.",
-        "confirmar":  [
-                          "CONFIRMAR"
-                      ],
-        "ideal_para":  "quem quer conhecer uma terapia diferente.",
-        "legenda_video":  "Pequenos pontos, uma grande pausa.",
-        "roteiro_video":  [
-                              "Mapa da orelha ou close da orelha.",
-                              "Localização dos pontos.",
-                              "Aplicação das sementes ou cristais.",
-                              "Resultado final na orelha."
-                          ],
-        "slug":  "auriculoterapia",
-        "video":  "assets/videos/auriculoterapia.mp4",
-        "capa":  "assets/videos/auriculoterapia.webp"
+        "aba": "massagem-terapias",
+        "nome": "Auriculoterapia",
+        "preco": 140,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Estímulo de pontos da orelha com sementes ou cristais, uma técnica tradicional usada como apoio ao relaxamento.",
+        "confirmar": [
+            "CONFIRMAR"
+        ],
+        "ideal_para": "quem quer conhecer uma terapia diferente.",
+        "legenda_video": "Pequenos pontos, uma grande pausa.",
+        "roteiro_video": [
+            "Mapa da orelha ou close da orelha.",
+            "Localização dos pontos.",
+            "Aplicação das sementes ou cristais.",
+            "Resultado final na orelha."
+        ],
+        "slug": "auriculoterapia",
+        "video": "assets/videos/auriculoterapia.mp4",
+        "capa": "assets/videos/auriculoterapia.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Massagem Corporal + Head Spa",
-        "preco":  400,
-        "duracao":  "1h30",
-        "pessoas":  1,
-        "descricao":  "Uma combinação de massagem corporal e head spa para cuidar do corpo e da cabeça. Secagem inclusa.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "quem quer os dois cuidados num só horário.",
-        "legenda_video":  "Corpo e cabeça, no mesmo ritual.",
-        "roteiro_video":  [
-                              "Massagem nas costas.",
-                              "Cliente passando para o lavatório.",
-                              "Head spa com espuma.",
-                              "Secagem."
-                          ],
-        "slug":  "massagem-corporal-head-spa",
-        "video":  "assets/videos/massagem-corporal-head-spa.mp4",
-        "capa":  "assets/videos/massagem-corporal-head-spa.webp"
+        "aba": "massagem-terapias",
+        "nome": "Massagem Corporal + Head Spa",
+        "preco": 400,
+        "duracao": "1h30",
+        "pessoas": 1,
+        "descricao": "Uma combinação de massagem corporal e head spa para cuidar do corpo e da cabeça. Secagem inclusa.",
+        "confirmar": [],
+        "ideal_para": "quem quer os dois cuidados num só horário.",
+        "legenda_video": "Corpo e cabeça, no mesmo ritual.",
+        "roteiro_video": [
+            "Massagem nas costas.",
+            "Cliente passando para o lavatório.",
+            "Head spa com espuma.",
+            "Secagem."
+        ],
+        "slug": "massagem-corporal-head-spa",
+        "video": "assets/videos/massagem-corporal-head-spa.mp4",
+        "capa": "assets/videos/massagem-corporal-head-spa.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Corporal + Facial + Head Spa + Escalda-Pés",
-        "preco":  430,
-        "duracao":  "1h30",
-        "pessoas":  1,
-        "descricao":  "O ritual completo: massagem no corpo, massagem facial, head spa e escalda-pés. Da cabeça aos pés, sem pular nada.",
-        "confirmar":  [
-                          "CONFIRMAR se é massagem facial"
-                      ],
-        "ideal_para":  "aniversário, presente, ou aquele dia em que você merece tudo.",
-        "legenda_video":  "Da cabeça aos pés, sem pular nada.",
-        "roteiro_video":  [
-                              "Pés no escalda-pés.",
-                              "Massagem no corpo.",
-                              "Massagem no rosto.",
-                              "Head spa e secagem."
-                          ],
-        "slug":  "corporal-facial-head-spa-escalda-pes",
-        "video":  "assets/videos/corporal-facial-head-spa-escalda-pes.mp4",
-        "capa":  "assets/videos/corporal-facial-head-spa-escalda-pes.webp",
-        "selo":  "o ritual que encantou o nosso Instagram"
+        "aba": "massagem-terapias",
+        "nome": "Corporal + Facial + Head Spa + Escalda-Pés",
+        "preco": 430,
+        "duracao": "1h30",
+        "pessoas": 1,
+        "descricao": "O ritual completo: massagem no corpo, massagem facial, head spa e escalda-pés. Da cabeça aos pés, sem pular nada.",
+        "confirmar": [
+            "CONFIRMAR se é massagem facial"
+        ],
+        "ideal_para": "aniversário, presente, ou aquele dia em que você merece tudo.",
+        "legenda_video": "Da cabeça aos pés, sem pular nada.",
+        "roteiro_video": [
+            "Pés no escalda-pés.",
+            "Massagem no corpo.",
+            "Massagem no rosto.",
+            "Head spa e secagem."
+        ],
+        "slug": "corporal-facial-head-spa-escalda-pes",
+        "video": "assets/videos/corporal-facial-head-spa-escalda-pes.mp4",
+        "capa": "assets/videos/corporal-facial-head-spa-escalda-pes.webp",
+        "selo": "o ritual que encantou o nosso Instagram",
+        "foto": "assets/img/cuidados/corporal-facial-head-spa-escalda-pes.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Massagem Acolhedora",
-        "preco":  530,
-        "duracao":  "1h30",
-        "pessoas":  1,
-        "descricao":  "Duas profissionais ao mesmo tempo: uma cuida da sua cabeça no head spa e a outra do seu corpo. Tem ainda ozônio, escalda-pés e massagem facial. É o abraço mais completo do Luna.",
-        "confirmar":  [
-
-                      ],
-        "ideal_para":  "quem nunca foi cuidada por quatro mãos; um presente inesquecível.",
-        "legenda_video":  "Quatro mãos, um só momento: o seu.",
-        "roteiro_video":  [
-                              "Plano aberto: as duas profissionais trabalhando juntas.",
-                              "Close no head spa.",
-                              "Close na massagem do corpo.",
-                              "Escalda-pés e o rosto relaxado."
-                          ],
-        "slug":  "massagem-acolhedora",
-        "video":  "assets/videos/massagem-acolhedora.mp4",
-        "capa":  "assets/videos/massagem-acolhedora.webp"
+        "aba": "massagem-terapias",
+        "nome": "Massagem Acolhedora",
+        "preco": 530,
+        "duracao": "1h30",
+        "pessoas": 1,
+        "descricao": "Duas profissionais ao mesmo tempo: uma cuida da sua cabeça no head spa e a outra do seu corpo. Tem ainda ozônio, escalda-pés e massagem facial. É o abraço mais completo do Luna.",
+        "confirmar": [],
+        "ideal_para": "quem nunca foi cuidada por quatro mãos; um presente inesquecível.",
+        "legenda_video": "Quatro mãos, um só momento: o seu.",
+        "roteiro_video": [
+            "Plano aberto: as duas profissionais trabalhando juntas.",
+            "Close no head spa.",
+            "Close na massagem do corpo.",
+            "Escalda-pés e o rosto relaxado."
+        ],
+        "slug": "massagem-acolhedora",
+        "video": "assets/videos/massagem-acolhedora.mp4",
+        "capa": "assets/videos/massagem-acolhedora.webp",
+        "foto": "assets/img/cuidados/massagem-acolhedora.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Massagem das Amigas",
-        "preco":  850,
-        "duracao":  "2h",
-        "pessoas":  2,
-        "descricao":  "Duas amigas, o mesmo momento de cuidado.",
-        "confirmar":  [
-                          "CONFIRMAR o que inclui e se é ao mesmo tempo, na mesma sala"
-                      ],
-        "ideal_para":  "comemorar, matar a saudade ou presentear a melhor amiga.",
-        "legenda_video":  "Cuidado bom é cuidado dividido.",
-        "roteiro_video":  [
-                              "As duas chegando juntas.",
-                              "As duas nas macas lado a lado.",
-                              "Close dos cuidados.",
-                              "As duas rindo no fim."
-                          ],
-        "slug":  "massagem-das-amigas",
-        "video":  "assets/videos/massagem-das-amigas.mp4",
-        "capa":  "assets/videos/massagem-das-amigas.webp"
+        "aba": "massagem-terapias",
+        "nome": "Massagem das Amigas",
+        "preco": 850,
+        "duracao": "2h",
+        "pessoas": 2,
+        "descricao": "Duas amigas, o mesmo momento de cuidado.",
+        "confirmar": [
+            "CONFIRMAR o que inclui e se é ao mesmo tempo, na mesma sala"
+        ],
+        "ideal_para": "comemorar, matar a saudade ou presentear a melhor amiga.",
+        "legenda_video": "Cuidado bom é cuidado dividido.",
+        "roteiro_video": [
+            "As duas chegando juntas.",
+            "As duas nas macas lado a lado.",
+            "Close dos cuidados.",
+            "As duas rindo no fim."
+        ],
+        "slug": "massagem-das-amigas",
+        "video": "assets/videos/massagem-das-amigas.mp4",
+        "capa": "assets/videos/massagem-das-amigas.webp"
     },
     {
-        "aba":  "massagem-terapias",
-        "nome":  "Massagem Casal",
-        "preco":  750,
-        "duracao":  "2h",
-        "pessoas":  2,
-        "descricao":  "Um momento a dois, para desacelerar juntos.",
-        "confirmar":  [
-                          "CONFIRMAR o que inclui e se é ao mesmo tempo, na mesma sala"
-                      ],
-        "ideal_para":  "aniversário de namoro ou casamento, ou um presente para os dois.",
-        "legenda_video":  "Duas horas para desacelerar juntos.",
-        "roteiro_video":  [
-                              "A sala preparada para dois.",
-                              "O casal nas macas.",
-                              "Close das massagens.",
-                              "Mãos dadas no fim."
-                          ],
-        "slug":  "massagem-casal",
-        "video":  "assets/videos/massagem-casal.mp4",
-        "capa":  "assets/videos/massagem-casal.webp"
+        "aba": "massagem-terapias",
+        "nome": "Massagem Casal",
+        "preco": 750,
+        "duracao": "2h",
+        "pessoas": 2,
+        "descricao": "Um momento a dois, para desacelerar juntos.",
+        "confirmar": [
+            "CONFIRMAR o que inclui e se é ao mesmo tempo, na mesma sala"
+        ],
+        "ideal_para": "aniversário de namoro ou casamento, ou um presente para os dois.",
+        "legenda_video": "Duas horas para desacelerar juntos.",
+        "roteiro_video": [
+            "A sala preparada para dois.",
+            "O casal nas macas.",
+            "Close das massagens.",
+            "Mãos dadas no fim."
+        ],
+        "slug": "massagem-casal",
+        "video": "assets/videos/massagem-casal.mp4",
+        "capa": "assets/videos/massagem-casal.webp"
     },
     {
-        "aba":  "pes",
-        "nome":  "Foot Spa Relax",
-        "preco":  120,
-        "duracao":  "30 min",
-        "pessoas":  1,
-        "descricao":  "Escalda-pés e massagem nos pés para descansar quem te carrega o dia todo.",
-        "confirmar":  [
-                          "CONFIRMAR em quais cuidados entra"
-                      ],
-        "ideal_para":  "uma pausa rápida; um mimo para dar de presente.",
-        "legenda_video":  "Para quem te carrega o dia todo.",
-        "roteiro_video":  [
-                              "Pés entrando na água.",
-                              "Massagem nas solas.",
-                              "Óleo nos pés.",
-                              "Pés envolvidos na toalha."
-                          ],
-        "slug":  "foot-spa-relax",
-        "video":  "assets/videos/foot-spa-relax.mp4",
-        "capa":  "assets/videos/foot-spa-relax.webp"
+        "aba": "pes",
+        "nome": "Foot Spa Relax",
+        "preco": 120,
+        "duracao": "30 min",
+        "pessoas": 1,
+        "descricao": "Escalda-pés e massagem nos pés para descansar quem te carrega o dia todo.",
+        "confirmar": [
+            "CONFIRMAR em quais cuidados entra"
+        ],
+        "ideal_para": "uma pausa rápida; um mimo para dar de presente.",
+        "legenda_video": "Para quem te carrega o dia todo.",
+        "roteiro_video": [
+            "Pés entrando na água.",
+            "Massagem nas solas.",
+            "Óleo nos pés.",
+            "Pés envolvidos na toalha."
+        ],
+        "slug": "foot-spa-relax",
+        "video": "assets/videos/foot-spa-relax.mp4",
+        "capa": "assets/videos/foot-spa-relax.webp",
+        "foto": "assets/img/cuidados/foot-spa-relax.webp"
     },
     {
-        "aba":  "pes",
-        "nome":  "Foot Spa Renovação",
-        "preco":  150,
-        "duracao":  "45 min",
-        "pessoas":  1,
-        "descricao":  "O foot spa com mais tempo e mais cuidado: escalda-pés, massagem e hidratação com óleo de rosa mosqueta.",
-        "confirmar":  [
-                          "CONFIRMAR o que muda em relação ao Relax",
-                          "CONFIRMAR",
-                          "CONFIRMAR em quais cuidados entra"
-                      ],
-        "ideal_para":  "pés cansados e ressecados.",
-        "legenda_video":  "Pés macios, passos leves.",
-        "roteiro_video":  [
-                              "Escalda-pés.",
-                              "Esfoliação ou cuidado da pele.",
-                              "Óleo de rosa mosqueta.",
-                              "Massagem final."
-                          ],
-        "slug":  "foot-spa-renovacao",
-        "video":  "assets/videos/foot-spa-renovacao.mp4",
-        "capa":  "assets/videos/foot-spa-renovacao.webp"
+        "aba": "pes",
+        "nome": "Foot Spa Renovação",
+        "preco": 150,
+        "duracao": "45 min",
+        "pessoas": 1,
+        "descricao": "O foot spa com mais tempo e mais cuidado: escalda-pés, massagem e hidratação com óleo de rosa mosqueta.",
+        "confirmar": [
+            "CONFIRMAR o que muda em relação ao Relax",
+            "CONFIRMAR",
+            "CONFIRMAR em quais cuidados entra"
+        ],
+        "ideal_para": "pés cansados e ressecados.",
+        "legenda_video": "Pés macios, passos leves.",
+        "roteiro_video": [
+            "Escalda-pés.",
+            "Esfoliação ou cuidado da pele.",
+            "Óleo de rosa mosqueta.",
+            "Massagem final."
+        ],
+        "slug": "foot-spa-renovacao",
+        "video": "assets/videos/foot-spa-renovacao.mp4",
+        "capa": "assets/videos/foot-spa-renovacao.webp",
+        "foto": "assets/img/cuidados/foot-spa-renovacao.webp"
     },
     {
-        "aba":  "pes",
-        "nome":  "Pés + Escalda + Esfoliação",
-        "preco":  180,
-        "duracao":  "1h",
-        "pessoas":  1,
-        "descricao":  "Uma hora para os pés: escalda-pés, esfoliação e massagem.",
-        "confirmar":  [
-                          "CONFIRMAR em quais cuidados entra"
-                      ],
-        "ideal_para":  "quem quer o cuidado mais completo para os pés.",
-        "legenda_video":  "Uma hora só para os seus pés.",
-        "roteiro_video":  [
-                              "Escalda-pés.",
-                              "Esfoliação em close.",
-                              "Enxágue.",
-                              "Massagem com óleo."
-                          ],
-        "slug":  "pes-escalda-esfoliacao",
-        "video":  "assets/videos/pes-escalda-esfoliacao.mp4",
-        "capa":  "assets/videos/pes-escalda-esfoliacao.webp"
+        "aba": "pes",
+        "nome": "Pés + Escalda + Esfoliação",
+        "preco": 180,
+        "duracao": "1h",
+        "pessoas": 1,
+        "descricao": "Uma hora para os pés: escalda-pés, esfoliação e massagem.",
+        "confirmar": [
+            "CONFIRMAR em quais cuidados entra"
+        ],
+        "ideal_para": "quem quer o cuidado mais completo para os pés.",
+        "legenda_video": "Uma hora só para os seus pés.",
+        "roteiro_video": [
+            "Escalda-pés.",
+            "Esfoliação em close.",
+            "Enxágue.",
+            "Massagem com óleo."
+        ],
+        "slug": "pes-escalda-esfoliacao",
+        "video": "assets/videos/pes-escalda-esfoliacao.mp4",
+        "capa": "assets/videos/pes-escalda-esfoliacao.webp"
     }
 ]
